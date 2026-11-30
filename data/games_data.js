@@ -1,6 +1,6 @@
 window.GAMES_DATA = {
-  "last_updated": "2026-11-29T23:33:20.925405+02:00",
-  "last_updated_display": "29/11/2026 23:33:20",
+  "last_updated": "2026-11-30T14:52:25.858200+02:00",
+  "last_updated_display": "30/11/2026 14:52:25",
   "pini_channel": {
     "channel_name": "ספורט באיכות גבוהה (פיני בראל)",
     "series_name": "מעקבדיה",
@@ -405,11 +405,11 @@ window.GAMES_DATA = {
       "team_color": "#E03A3E",
       "bio": "פורוורד פורטלנד טרייל בלייזרס. נבחר במקום ה-9 בדראפט 2020. הישראלי הבכיר בליגה ואולסטאר NBA.",
       "status": {
-        "status": "Active",
-        "is_playing": "YES",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "last_updated": "2026-11-29T21:33:27.838847+00:00"
+        "status": "Day-To-Day",
+        "is_playing": "GTD",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "last_updated": "2026-11-30T12:52:30.501258+00:00"
       },
       "total_games": 85,
       "games": [
@@ -464,20 +464,20 @@ window.GAMES_DATA = {
             "badge": "League Pass / טרם פורסם"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": true,
@@ -491,7 +491,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1267.6,
+            "hours_ago": 1282.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -564,20 +564,20 @@ window.GAMES_DATA = {
             "badge": "League Pass / טרם פורסם"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": true,
@@ -591,7 +591,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1153.6,
+            "hours_ago": 1168.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -664,20 +664,20 @@ window.GAMES_DATA = {
             "badge": "League Pass / טרם פורסם"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": true,
@@ -691,7 +691,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1123.6,
+            "hours_ago": 1138.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -764,20 +764,20 @@ window.GAMES_DATA = {
             "badge": "League Pass / טרם פורסם"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": true,
@@ -791,7 +791,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1051.6,
+            "hours_ago": 1066.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -864,20 +864,20 @@ window.GAMES_DATA = {
             "badge": "League Pass / טרם פורסם"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -891,7 +891,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 931.6,
+            "hours_ago": 946.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -964,20 +964,20 @@ window.GAMES_DATA = {
             "badge": "League Pass / טרם פורסם"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -991,7 +991,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 883.6,
+            "hours_ago": 898.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -1064,20 +1064,20 @@ window.GAMES_DATA = {
             "badge": "League Pass / טרם פורסם"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -1091,7 +1091,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 786.6,
+            "hours_ago": 801.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -1164,20 +1164,20 @@ window.GAMES_DATA = {
             "badge": "League Pass / טרם פורסם"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -1191,7 +1191,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 739.6,
+            "hours_ago": 754.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -1264,20 +1264,20 @@ window.GAMES_DATA = {
             "badge": "League Pass / טרם פורסם"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -1291,7 +1291,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 698.6,
+            "hours_ago": 713.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -1364,20 +1364,20 @@ window.GAMES_DATA = {
             "badge": "League Pass / טרם פורסם"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -1391,7 +1391,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 643.6,
+            "hours_ago": 658.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -1464,20 +1464,20 @@ window.GAMES_DATA = {
             "badge": "League Pass / טרם פורסם"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -1491,7 +1491,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 595.6,
+            "hours_ago": 610.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -1564,20 +1564,20 @@ window.GAMES_DATA = {
             "badge": "League Pass / טרם פורסם"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -1591,7 +1591,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 546.6,
+            "hours_ago": 561.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -1664,20 +1664,20 @@ window.GAMES_DATA = {
             "badge": "League Pass / טרם פורסם"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -1691,7 +1691,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 522.6,
+            "hours_ago": 537.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -1764,20 +1764,20 @@ window.GAMES_DATA = {
             "badge": "League Pass / טרם פורסם"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -1791,7 +1791,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 449.6,
+            "hours_ago": 464.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -1864,20 +1864,20 @@ window.GAMES_DATA = {
             "badge": "League Pass / טרם פורסם"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -1891,7 +1891,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 426.6,
+            "hours_ago": 441.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -1964,20 +1964,20 @@ window.GAMES_DATA = {
             "badge": "League Pass / טרם פורסם"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -1991,7 +1991,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 378.6,
+            "hours_ago": 393.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -2064,20 +2064,20 @@ window.GAMES_DATA = {
             "badge": "League Pass / טרם פורסם"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -2091,7 +2091,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 308.6,
+            "hours_ago": 323.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -2164,20 +2164,20 @@ window.GAMES_DATA = {
             "badge": "League Pass / טרם פורסם"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -2191,7 +2191,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 284.6,
+            "hours_ago": 299.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -2254,20 +2254,20 @@ window.GAMES_DATA = {
             "badge": "League Pass / טרם פורסם"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -2281,7 +2281,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 236.6,
+            "hours_ago": 251.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -2344,20 +2344,20 @@ window.GAMES_DATA = {
             "badge": "League Pass / טרם פורסם"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -2371,7 +2371,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 189.1,
+            "hours_ago": 204.4,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -2444,20 +2444,20 @@ window.GAMES_DATA = {
             "badge": "League Pass / טרם פורסם"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -2471,7 +2471,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 141.6,
+            "hours_ago": 156.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -2544,20 +2544,20 @@ window.GAMES_DATA = {
             "badge": "League Pass / טרם פורסם"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -2571,7 +2571,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 90.6,
+            "hours_ago": 105.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -2644,20 +2644,20 @@ window.GAMES_DATA = {
             "badge": "League Pass / טרם פורסם"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -2671,8 +2671,8 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 43.1,
-            "is_spoiler_period": true,
+            "hours_ago": 58.4,
+            "is_spoiler_period": false,
             "stats": {
               "has_played": true,
               "minutes": "37",
@@ -2722,42 +2722,42 @@ window.GAMES_DATA = {
             "abbrev": "NO",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png"
           },
-          "status": "Scheduled",
-          "status_detail": "Sun, November 29th at 6:00 PM EST",
-          "is_completed": false,
+          "status": "Final",
+          "status_detail": "Final",
+          "is_completed": true,
           "season_type": "עונה סדירה (Regular Season)",
           "season_type_en": "Regular Season",
           "season_type_id": 2,
           "us_broadcast": "BlazerVision, GCSEN, Pelicans.com",
           "tv_broadcast": {
-            "channel_name": "5STARS (ערוץ 5 כוכבים)",
-            "channel_code": "5STARS",
-            "channel_number": "אפיק 59",
+            "channel_name": "טרם עודכן שידור ישראלי (זמין ב-NBA League Pass)",
+            "channel_code": "LEAGUE_PASS",
+            "channel_number": "NBA App / League Pass",
             "is_free_tier": false,
-            "tier_name": "ערוץ בתשלום נוסף (חבילת פרימיום)",
-            "tier_badge": "🔒 ערוץ בתשלום (אפיק 59)",
-            "tier_type": "PAID",
-            "is_live": true,
-            "broadcast_title": "NBA: פורטלנד  - ניו אורלינס , עונה סדירה",
-            "broadcast_time": "01:00",
-            "status": "CONFIRMED_BROADCAST",
-            "badge": "שידור חי בערוץ הספורט"
+            "tier_name": "NBA League Pass",
+            "tier_badge": "🌐 NBA League Pass",
+            "tier_type": "LEAGUE_PASS",
+            "is_live": false,
+            "broadcast_title": "",
+            "broadcast_time": "",
+            "status": "NOT_SCHEDULED_YET",
+            "badge": "League Pass / טרם פורסם"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -2769,8 +2769,28 @@ window.GAMES_DATA = {
             "channel_url": "https://www.youtube.com/@PiniBarel"
           },
           "player_boxscore": {
-            "available": false,
-            "is_completed": false
+            "available": true,
+            "is_completed": true,
+            "hours_ago": 13.9,
+            "is_spoiler_period": true,
+            "stats": {
+              "has_played": true,
+              "minutes": "15",
+              "points": "7",
+              "rebounds": "7",
+              "assists": "0",
+              "steals": "0",
+              "blocks": "0",
+              "fg": "2-7",
+              "three_pt": "0-3",
+              "ft": "3-4",
+              "turnovers": "1",
+              "plus_minus": "-3",
+              "final_scores": {
+                "POR": "112",
+                "NO": "109"
+              }
+            }
           }
         },
         {
@@ -2824,20 +2844,20 @@ window.GAMES_DATA = {
             "badge": "שידור חי בערוץ הספורט"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -2904,20 +2924,20 @@ window.GAMES_DATA = {
             "badge": "שידור חי בערוץ הספורט"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -2984,20 +3004,20 @@ window.GAMES_DATA = {
             "badge": "שידור חי בערוץ הספורט"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -3064,20 +3084,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -3144,20 +3164,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -3224,20 +3244,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -3304,20 +3324,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -3384,20 +3404,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -3464,20 +3484,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -3544,20 +3564,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -3624,20 +3644,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -3704,20 +3724,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -3784,20 +3804,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -3864,20 +3884,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -3944,20 +3964,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -4024,20 +4044,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -4104,20 +4124,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -4184,20 +4204,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -4264,20 +4284,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -4344,20 +4364,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -4424,20 +4444,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -4504,20 +4524,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -4584,20 +4604,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -4664,20 +4684,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -4744,20 +4764,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -4824,20 +4844,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -4904,20 +4924,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -4984,20 +5004,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -5064,20 +5084,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -5144,20 +5164,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -5224,20 +5244,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -5304,20 +5324,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -5384,20 +5404,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -5464,20 +5484,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -5544,20 +5564,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -5624,20 +5644,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -5704,20 +5724,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -5784,20 +5804,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -5864,20 +5884,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -5944,20 +5964,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -6024,20 +6044,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -6104,20 +6124,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -6184,20 +6204,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -6264,20 +6284,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -6344,20 +6364,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -6424,20 +6444,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -6504,20 +6524,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -6584,20 +6604,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -6664,20 +6684,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -6744,20 +6764,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -6824,20 +6844,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -6904,20 +6924,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -6984,20 +7004,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -7064,20 +7084,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -7144,20 +7164,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -7224,20 +7244,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -7304,20 +7324,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -7384,20 +7404,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -7464,20 +7484,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -7544,20 +7564,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -7624,20 +7644,20 @@ window.GAMES_DATA = {
             "badge": "עתידי"
           },
           "player_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "deni_status": {
-            "is_playing": "YES",
-            "status": "Active",
-            "detail": "Healthy / No injuries reported",
-            "source": "ESPN / NBA Official Roster",
-            "badge_icon": "✅",
-            "badge_text": "כשיר ומשחק (Available)"
+            "is_playing": "GTD",
+            "status": "Day-To-Day",
+            "detail": "Injured",
+            "source": "ESPN / NBA Official Injury Feed",
+            "badge_icon": "🟡",
+            "badge_text": "בספק (Day-To-Day)"
           },
           "pini_summary": {
             "has_summary": false,
@@ -7655,21 +7675,21 @@ window.GAMES_DATA = {
         }
       ],
       "next_game": {
-        "id": "401910058",
-        "name": "New Orleans Pelicans at Portland Trail Blazers",
-        "short_name": "NO @ POR",
-        "utc_date": "2026-11-29T23:00Z",
-        "date_il": "2026-11-30",
-        "time_il": "01:00",
-        "display_datetime_il": "30/11/2026 01:00",
-        "day_name_en": "Monday",
-        "day_name_he": "יום שני",
+        "id": "401910074",
+        "name": "Minnesota Timberwolves at Portland Trail Blazers",
+        "short_name": "MIN @ POR",
+        "utc_date": "2026-12-02T04:00Z",
+        "date_il": "2026-12-02",
+        "time_il": "06:00",
+        "display_datetime_il": "02/12/2026 06:00",
+        "day_name_en": "Wednesday",
+        "day_name_he": "יום רביעי",
         "is_home": true,
         "opponent": {
-          "id": "3",
-          "name": "New Orleans Pelicans",
-          "abbrev": "NO",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png"
+          "id": "16",
+          "name": "Minnesota Timberwolves",
+          "abbrev": "MIN",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png"
         },
         "home_team": {
           "id": "22",
@@ -7678,47 +7698,47 @@ window.GAMES_DATA = {
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png"
         },
         "away_team": {
-          "id": "3",
-          "name": "New Orleans Pelicans",
-          "abbrev": "NO",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png"
+          "id": "16",
+          "name": "Minnesota Timberwolves",
+          "abbrev": "MIN",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png"
         },
         "status": "Scheduled",
-        "status_detail": "Sun, November 29th at 6:00 PM EST",
+        "status_detail": "Tue, December 1st at 11:00 PM EST",
         "is_completed": false,
         "season_type": "עונה סדירה (Regular Season)",
         "season_type_en": "Regular Season",
         "season_type_id": 2,
-        "us_broadcast": "BlazerVision, GCSEN, Pelicans.com",
+        "us_broadcast": "NBC, KUNP 16, BlazerVision, DAZN MIN",
         "tv_broadcast": {
-          "channel_name": "5STARS (ערוץ 5 כוכבים)",
-          "channel_code": "5STARS",
-          "channel_number": "אפיק 59",
-          "is_free_tier": false,
-          "tier_name": "ערוץ בתשלום נוסף (חבילת פרימיום)",
-          "tier_badge": "🔒 ערוץ בתשלום (אפיק 59)",
-          "tier_type": "PAID",
+          "channel_name": "5SPORT (ערוץ 5)",
+          "channel_code": "5SPORT",
+          "channel_number": "אפיק 55",
+          "is_free_tier": true,
+          "tier_name": "ערוץ פתוח בסיסי (בחינם בכל החבילות)",
+          "tier_badge": "🟢 ערוץ פתוח לכולם (אפיק 55)",
+          "tier_type": "FREE",
           "is_live": true,
-          "broadcast_title": "NBA: פורטלנד  - ניו אורלינס , עונה סדירה",
-          "broadcast_time": "01:00",
+          "broadcast_title": "NBA: פורטלנד  - מינסוטה, עונה סדירה",
+          "broadcast_time": "06:00",
           "status": "CONFIRMED_BROADCAST",
           "badge": "שידור חי בערוץ הספורט"
         },
         "player_status": {
-          "is_playing": "YES",
-          "status": "Active",
-          "detail": "Healthy / No injuries reported",
-          "source": "ESPN / NBA Official Roster",
-          "badge_icon": "✅",
-          "badge_text": "כשיר ומשחק (Available)"
+          "is_playing": "GTD",
+          "status": "Day-To-Day",
+          "detail": "Injured",
+          "source": "ESPN / NBA Official Injury Feed",
+          "badge_icon": "🟡",
+          "badge_text": "בספק (Day-To-Day)"
         },
         "deni_status": {
-          "is_playing": "YES",
-          "status": "Active",
-          "detail": "Healthy / No injuries reported",
-          "source": "ESPN / NBA Official Roster",
-          "badge_icon": "✅",
-          "badge_text": "כשיר ומשחק (Available)"
+          "is_playing": "GTD",
+          "status": "Day-To-Day",
+          "detail": "Injured",
+          "source": "ESPN / NBA Official Injury Feed",
+          "badge_icon": "🟡",
+          "badge_text": "בספק (Day-To-Day)"
         },
         "pini_summary": {
           "has_summary": false,
@@ -7756,7 +7776,7 @@ window.GAMES_DATA = {
         "is_playing": "YES",
         "detail": "Healthy / No injuries reported",
         "source": "ESPN / NBA Official Roster",
-        "last_updated": "2026-11-29T21:33:27.957221+00:00"
+        "last_updated": "2026-11-30T12:52:30.586702+00:00"
       },
       "total_games": 86,
       "games": [
@@ -7838,7 +7858,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1294.6,
+            "hours_ago": 1309.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -7938,7 +7958,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1246.1,
+            "hours_ago": 1261.4,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -8038,7 +8058,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1150.6,
+            "hours_ago": 1165.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -8138,7 +8158,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1102.1,
+            "hours_ago": 1117.4,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -8228,7 +8248,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 934.1,
+            "hours_ago": 949.4,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -8318,7 +8338,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 862.1,
+            "hours_ago": 877.4,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -8408,7 +8428,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 839.6,
+            "hours_ago": 854.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -9388,7 +9408,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 213.1,
+            "hours_ago": 228.4,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -9638,8 +9658,8 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 45.1,
-            "is_spoiler_period": true,
+            "hours_ago": 60.4,
+            "is_spoiler_period": false,
             "stats": {
               "has_played": true,
               "minutes": "9",
@@ -9697,18 +9717,18 @@ window.GAMES_DATA = {
           "season_type_id": 2,
           "us_broadcast": "DAZN (YES)",
           "tv_broadcast": {
-            "channel_name": "5STARS (ערוץ 5 כוכבים)",
-            "channel_code": "5STARS",
-            "channel_number": "אפיק 59",
+            "channel_name": "טרם עודכן שידור ישראלי (זמין ב-NBA League Pass)",
+            "channel_code": "LEAGUE_PASS",
+            "channel_number": "NBA App / League Pass",
             "is_free_tier": false,
-            "tier_name": "ערוץ בתשלום נוסף (חבילת פרימיום)",
-            "tier_badge": "🔒 ערוץ בתשלום (אפיק 59)",
-            "tier_type": "PAID",
-            "is_live": true,
-            "broadcast_title": "NBA: פורטלנד  - ניו אורלינס , עונה סדירה",
-            "broadcast_time": "01:00",
-            "status": "CONFIRMED_BROADCAST",
-            "badge": "שידור חי בערוץ הספורט"
+            "tier_name": "NBA League Pass",
+            "tier_badge": "🌐 NBA League Pass",
+            "tier_type": "LEAGUE_PASS",
+            "is_live": false,
+            "broadcast_title": "",
+            "broadcast_time": "",
+            "status": "NOT_SCHEDULED_YET",
+            "badge": "League Pass / טרם פורסם"
           },
           "player_status": {
             "is_playing": "YES",
@@ -9738,7 +9758,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 22.6,
+            "hours_ago": 37.9,
             "is_spoiler_period": true,
             "stats": {
               "has_played": false,
@@ -9795,8 +9815,8 @@ window.GAMES_DATA = {
             "tier_badge": "🟢 ערוץ פתוח לכולם (אפיק 55)",
             "tier_type": "FREE",
             "is_live": true,
-            "broadcast_title": "NBA: גולדן סטייט - ל.א. קליפרס, עונה סדירה",
-            "broadcast_time": "03:30",
+            "broadcast_title": "NBA: יוסטון - לוס אנג׳לס לייקרס, עונה סדירה",
+            "broadcast_time": "02:30",
             "status": "CONFIRMED_BROADCAST",
             "badge": "שידור חי בערוץ הספורט"
           },
@@ -14836,8 +14856,8 @@ window.GAMES_DATA = {
           "tier_badge": "🟢 ערוץ פתוח לכולם (אפיק 55)",
           "tier_type": "FREE",
           "is_live": true,
-          "broadcast_title": "NBA: גולדן סטייט - ל.א. קליפרס, עונה סדירה",
-          "broadcast_time": "03:30",
+          "broadcast_title": "NBA: יוסטון - לוס אנג׳לס לייקרס, עונה סדירה",
+          "broadcast_time": "02:30",
           "status": "CONFIRMED_BROADCAST",
           "badge": "שידור חי בערוץ הספורט"
         },
@@ -14893,7 +14913,7 @@ window.GAMES_DATA = {
         "is_playing": "YES",
         "detail": "Healthy / No injuries reported",
         "source": "ESPN / NBA Official Roster",
-        "last_updated": "2026-11-29T21:33:28.038620+00:00"
+        "last_updated": "2026-11-30T12:52:30.672630+00:00"
       },
       "total_games": 86,
       "games": [
@@ -14975,7 +14995,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1294.6,
+            "hours_ago": 1309.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -15075,7 +15095,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1246.1,
+            "hours_ago": 1261.4,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -15175,7 +15195,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1150.6,
+            "hours_ago": 1165.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -15275,7 +15295,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1102.1,
+            "hours_ago": 1117.4,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -15375,7 +15395,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 934.1,
+            "hours_ago": 949.4,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -15465,7 +15485,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 862.1,
+            "hours_ago": 877.4,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -15555,7 +15575,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 839.6,
+            "hours_ago": 854.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -15655,7 +15675,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 790.1,
+            "hours_ago": 805.4,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -15745,7 +15765,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 718.1,
+            "hours_ago": 733.4,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -15845,7 +15865,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 671.6,
+            "hours_ago": 686.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -15935,7 +15955,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 645.1,
+            "hours_ago": 660.4,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -16025,7 +16045,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 597.1,
+            "hours_ago": 612.4,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -16125,7 +16145,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 525.1,
+            "hours_ago": 540.4,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -16225,7 +16245,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 501.1,
+            "hours_ago": 516.4,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -16325,7 +16345,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 428.6,
+            "hours_ago": 443.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -16425,7 +16445,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 356.6,
+            "hours_ago": 371.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -16525,7 +16545,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 309.1,
+            "hours_ago": 324.4,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -16625,7 +16645,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 261.1,
+            "hours_ago": 276.4,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -16725,7 +16745,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 213.1,
+            "hours_ago": 228.4,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -16825,7 +16845,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 141.1,
+            "hours_ago": 156.4,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -16925,7 +16945,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 92.6,
+            "hours_ago": 107.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -17025,8 +17045,8 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 45.1,
-            "is_spoiler_period": true,
+            "hours_ago": 60.4,
+            "is_spoiler_period": false,
             "stats": {
               "has_played": true,
               "minutes": "22",
@@ -17084,18 +17104,18 @@ window.GAMES_DATA = {
           "season_type_id": 2,
           "us_broadcast": "DAZN (YES)",
           "tv_broadcast": {
-            "channel_name": "5STARS (ערוץ 5 כוכבים)",
-            "channel_code": "5STARS",
-            "channel_number": "אפיק 59",
+            "channel_name": "טרם עודכן שידור ישראלי (זמין ב-NBA League Pass)",
+            "channel_code": "LEAGUE_PASS",
+            "channel_number": "NBA App / League Pass",
             "is_free_tier": false,
-            "tier_name": "ערוץ בתשלום נוסף (חבילת פרימיום)",
-            "tier_badge": "🔒 ערוץ בתשלום (אפיק 59)",
-            "tier_type": "PAID",
-            "is_live": true,
-            "broadcast_title": "NBA: פורטלנד  - ניו אורלינס , עונה סדירה",
-            "broadcast_time": "01:00",
-            "status": "CONFIRMED_BROADCAST",
-            "badge": "שידור חי בערוץ הספורט"
+            "tier_name": "NBA League Pass",
+            "tier_badge": "🌐 NBA League Pass",
+            "tier_type": "LEAGUE_PASS",
+            "is_live": false,
+            "broadcast_title": "",
+            "broadcast_time": "",
+            "status": "NOT_SCHEDULED_YET",
+            "badge": "League Pass / טרם פורסם"
           },
           "player_status": {
             "is_playing": "YES",
@@ -17125,7 +17145,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 22.6,
+            "hours_ago": 37.9,
             "is_spoiler_period": true,
             "stats": {
               "has_played": true,
@@ -17192,8 +17212,8 @@ window.GAMES_DATA = {
             "tier_badge": "🟢 ערוץ פתוח לכולם (אפיק 55)",
             "tier_type": "FREE",
             "is_live": true,
-            "broadcast_title": "NBA: גולדן סטייט - ל.א. קליפרס, עונה סדירה",
-            "broadcast_time": "03:30",
+            "broadcast_title": "NBA: יוסטון - לוס אנג׳לס לייקרס, עונה סדירה",
+            "broadcast_time": "02:30",
             "status": "CONFIRMED_BROADCAST",
             "badge": "שידור חי בערוץ הספורט"
           },
@@ -22233,8 +22253,8 @@ window.GAMES_DATA = {
           "tier_badge": "🟢 ערוץ פתוח לכולם (אפיק 55)",
           "tier_type": "FREE",
           "is_live": true,
-          "broadcast_title": "NBA: גולדן סטייט - ל.א. קליפרס, עונה סדירה",
-          "broadcast_time": "03:30",
+          "broadcast_title": "NBA: יוסטון - לוס אנג׳לס לייקרס, עונה סדירה",
+          "broadcast_time": "02:30",
           "status": "CONFIRMED_BROADCAST",
           "badge": "שידור חי בערוץ הספורט"
         },
@@ -22290,7 +22310,7 @@ window.GAMES_DATA = {
         "is_playing": "YES",
         "detail": "Healthy / No injuries reported",
         "source": "ESPN / NBA Official Roster",
-        "last_updated": "2026-11-29T21:33:28.122541+00:00"
+        "last_updated": "2026-11-30T12:52:30.731001+00:00"
       },
       "total_games": 87,
       "games": [
@@ -22372,7 +22392,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1315.6,
+            "hours_ago": 1330.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -22472,7 +22492,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1242.8,
+            "hours_ago": 1258.1,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -22572,7 +22592,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1197.1,
+            "hours_ago": 1212.4,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -22672,7 +22692,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1123.6,
+            "hours_ago": 1138.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -22772,7 +22792,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1053.6,
+            "hours_ago": 1068.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -22872,7 +22892,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 931.1,
+            "hours_ago": 946.4,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -22972,7 +22992,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 883.6,
+            "hours_ago": 898.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -23072,7 +23092,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 836.6,
+            "hours_ago": 851.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -23172,7 +23192,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 789.6,
+            "hours_ago": 804.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -23272,7 +23292,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 741.6,
+            "hours_ago": 756.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -23372,7 +23392,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 693.6,
+            "hours_ago": 708.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -23472,7 +23492,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 644.6,
+            "hours_ago": 659.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -23572,7 +23592,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 594.6,
+            "hours_ago": 609.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -23672,7 +23692,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 546.6,
+            "hours_ago": 561.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -23772,7 +23792,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 499.6,
+            "hours_ago": 514.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -23872,7 +23892,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 450.6,
+            "hours_ago": 465.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -23972,7 +23992,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 378.6,
+            "hours_ago": 393.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -24072,7 +24092,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 331.6,
+            "hours_ago": 346.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -24172,7 +24192,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 258.6,
+            "hours_ago": 273.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -24272,7 +24292,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 210.6,
+            "hours_ago": 225.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -24372,7 +24392,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 186.6,
+            "hours_ago": 201.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -24472,7 +24492,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 138.6,
+            "hours_ago": 153.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -24572,7 +24592,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 90.6,
+            "hours_ago": 105.9,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -24623,26 +24643,26 @@ window.GAMES_DATA = {
             "abbrev": "MIN",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png"
           },
-          "status": "Scheduled",
-          "status_detail": "Sun, November 29th at 9:00 PM EST",
-          "is_completed": false,
+          "status": "Final",
+          "status_detail": "Final",
+          "is_completed": true,
           "season_type": "עונה סדירה (Regular Season)",
           "season_type_en": "Regular Season",
           "season_type_id": 2,
           "us_broadcast": "DAZN MIN",
           "tv_broadcast": {
-            "channel_name": "5SPORT (ערוץ 5)",
-            "channel_code": "5SPORT",
-            "channel_number": "אפיק 55",
-            "is_free_tier": true,
-            "tier_name": "ערוץ פתוח בסיסי (בחינם בכל החבילות)",
-            "tier_badge": "🟢 ערוץ פתוח לכולם (אפיק 55)",
-            "tier_type": "FREE",
-            "is_live": true,
-            "broadcast_title": "NBA: גולדן סטייט - ל.א. קליפרס, עונה סדירה",
-            "broadcast_time": "03:30",
-            "status": "CONFIRMED_BROADCAST",
-            "badge": "שידור חי בערוץ הספורט"
+            "channel_name": "טרם עודכן שידור ישראלי (זמין ב-NBA League Pass)",
+            "channel_code": "LEAGUE_PASS",
+            "channel_number": "NBA App / League Pass",
+            "is_free_tier": false,
+            "tier_name": "NBA League Pass",
+            "tier_badge": "🌐 NBA League Pass",
+            "tier_type": "LEAGUE_PASS",
+            "is_live": false,
+            "broadcast_title": "",
+            "broadcast_time": "",
+            "status": "NOT_SCHEDULED_YET",
+            "badge": "League Pass / טרם פורסם"
           },
           "player_status": {
             "is_playing": "YES",
@@ -24670,8 +24690,28 @@ window.GAMES_DATA = {
             "channel_url": "https://www.youtube.com/@PiniBarel"
           },
           "player_boxscore": {
-            "available": false,
-            "is_completed": false
+            "available": true,
+            "is_completed": true,
+            "hours_ago": 10.9,
+            "is_spoiler_period": true,
+            "stats": {
+              "has_played": true,
+              "minutes": "28",
+              "points": "9",
+              "rebounds": "2",
+              "assists": "2",
+              "steals": "1",
+              "blocks": "0",
+              "fg": "3-7",
+              "three_pt": "2-5",
+              "ft": "1-2",
+              "turnovers": "2",
+              "plus_minus": "-10",
+              "final_scores": {
+                "SAC": "98",
+                "MIN": "116"
+              }
+            }
           }
         },
         {
@@ -29716,21 +29756,21 @@ window.GAMES_DATA = {
         }
       ],
       "next_game": {
-        "id": "401910060",
-        "name": "Minnesota Timberwolves at Sacramento Kings",
-        "short_name": "MIN @ SAC",
-        "utc_date": "2026-11-30T02:00Z",
-        "date_il": "2026-11-30",
-        "time_il": "04:00",
-        "display_datetime_il": "30/11/2026 04:00",
-        "day_name_en": "Monday",
-        "day_name_he": "יום שני",
+        "id": "401910067",
+        "name": "New Orleans Pelicans at Sacramento Kings",
+        "short_name": "NO @ SAC",
+        "utc_date": "2026-12-01T03:00Z",
+        "date_il": "2026-12-01",
+        "time_il": "05:00",
+        "display_datetime_il": "01/12/2026 05:00",
+        "day_name_en": "Tuesday",
+        "day_name_he": "יום שלישי",
         "is_home": true,
         "opponent": {
-          "id": "16",
-          "name": "Minnesota Timberwolves",
-          "abbrev": "MIN",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png"
+          "id": "3",
+          "name": "New Orleans Pelicans",
+          "abbrev": "NO",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png"
         },
         "home_team": {
           "id": "23",
@@ -29739,18 +29779,18 @@ window.GAMES_DATA = {
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png"
         },
         "away_team": {
-          "id": "16",
-          "name": "Minnesota Timberwolves",
-          "abbrev": "MIN",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png"
+          "id": "3",
+          "name": "New Orleans Pelicans",
+          "abbrev": "NO",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png"
         },
         "status": "Scheduled",
-        "status_detail": "Sun, November 29th at 9:00 PM EST",
+        "status_detail": "Mon, November 30th at 10:00 PM EST",
         "is_completed": false,
         "season_type": "עונה סדירה (Regular Season)",
         "season_type_en": "Regular Season",
         "season_type_id": 2,
-        "us_broadcast": "DAZN MIN",
+        "us_broadcast": "GCSEN, Pelicans.com",
         "tv_broadcast": {
           "channel_name": "5SPORT (ערוץ 5)",
           "channel_code": "5SPORT",
@@ -29760,8 +29800,8 @@ window.GAMES_DATA = {
           "tier_badge": "🟢 ערוץ פתוח לכולם (אפיק 55)",
           "tier_type": "FREE",
           "is_live": true,
-          "broadcast_title": "NBA: גולדן סטייט - ל.א. קליפרס, עונה סדירה",
-          "broadcast_time": "03:30",
+          "broadcast_title": "NBA: פורטלנד  - מינסוטה, עונה סדירה",
+          "broadcast_time": "06:00",
           "status": "CONFIRMED_BROADCAST",
           "badge": "שידור חי בערוץ הספורט"
         },
@@ -29896,7 +29936,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1315.6,
+          "hours_ago": 1330.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -30034,7 +30074,7 @@ window.GAMES_DATA = {
         "ben_saraf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1294.6,
+          "hours_ago": 1309.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -30058,7 +30098,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1294.6,
+          "hours_ago": 1309.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -30132,20 +30172,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -30179,7 +30219,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1267.6,
+          "hours_ago": 1282.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -30204,7 +30244,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1267.6,
+        "hours_ago": 1282.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -30341,7 +30381,7 @@ window.GAMES_DATA = {
         "ben_saraf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1246.1,
+          "hours_ago": 1261.4,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -30365,7 +30405,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1246.1,
+          "hours_ago": 1261.4,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -30486,7 +30526,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1242.8,
+          "hours_ago": 1258.1,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -30607,7 +30647,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1197.1,
+          "hours_ago": 1212.4,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -30681,20 +30721,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -30728,7 +30768,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1153.6,
+          "hours_ago": 1168.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -30753,7 +30793,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1153.6,
+        "hours_ago": 1168.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -30890,7 +30930,7 @@ window.GAMES_DATA = {
         "ben_saraf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1150.6,
+          "hours_ago": 1165.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -30914,7 +30954,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1150.6,
+          "hours_ago": 1165.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -30988,20 +31028,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -31052,7 +31092,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1123.6,
+          "hours_ago": 1138.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -31076,7 +31116,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1123.6,
+          "hours_ago": 1138.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -31101,7 +31141,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1123.6,
+        "hours_ago": 1138.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -31238,7 +31278,7 @@ window.GAMES_DATA = {
         "ben_saraf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1102.1,
+          "hours_ago": 1117.4,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -31252,7 +31292,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1102.1,
+          "hours_ago": 1117.4,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -31373,7 +31413,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1053.6,
+          "hours_ago": 1068.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -31447,20 +31487,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -31494,7 +31534,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1051.6,
+          "hours_ago": 1066.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -31519,7 +31559,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1051.6,
+        "hours_ago": 1066.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -31656,7 +31696,7 @@ window.GAMES_DATA = {
         "ben_saraf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 934.1,
+          "hours_ago": 949.4,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -31670,7 +31710,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 934.1,
+          "hours_ago": 949.4,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -31734,20 +31774,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -31781,7 +31821,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 931.6,
+          "hours_ago": 946.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -31806,7 +31846,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 931.6,
+        "hours_ago": 946.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -31926,7 +31966,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 931.1,
+          "hours_ago": 946.4,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -32000,20 +32040,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -32064,7 +32104,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 883.6,
+          "hours_ago": 898.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -32088,7 +32128,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 883.6,
+          "hours_ago": 898.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -32113,7 +32153,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 883.6,
+        "hours_ago": 898.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -32250,7 +32290,7 @@ window.GAMES_DATA = {
         "ben_saraf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 862.1,
+          "hours_ago": 877.4,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -32264,7 +32304,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 862.1,
+          "hours_ago": 877.4,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -32392,7 +32432,7 @@ window.GAMES_DATA = {
         "ben_saraf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 839.6,
+          "hours_ago": 854.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -32416,7 +32456,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 839.6,
+          "hours_ago": 854.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -32537,7 +32577,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 836.6,
+          "hours_ago": 851.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -32679,7 +32719,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 790.1,
+          "hours_ago": 805.4,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -32790,7 +32830,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 789.6,
+          "hours_ago": 804.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -32864,20 +32904,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -32911,7 +32951,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 786.6,
+          "hours_ago": 801.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -32936,7 +32976,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 786.6,
+        "hours_ago": 801.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -33056,7 +33096,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 741.6,
+          "hours_ago": 756.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -33130,20 +33170,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -33177,7 +33217,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 739.6,
+          "hours_ago": 754.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -33202,7 +33242,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 739.6,
+        "hours_ago": 754.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -33343,7 +33383,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 718.1,
+          "hours_ago": 733.4,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -33417,20 +33457,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -33464,7 +33504,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 698.6,
+          "hours_ago": 713.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -33489,7 +33529,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 698.6,
+        "hours_ago": 713.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -33609,7 +33649,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 693.6,
+          "hours_ago": 708.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -33751,7 +33791,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 671.6,
+          "hours_ago": 686.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -33883,7 +33923,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 645.1,
+          "hours_ago": 660.4,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -33994,7 +34034,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 644.6,
+          "hours_ago": 659.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -34068,20 +34108,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -34115,7 +34155,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 643.6,
+          "hours_ago": 658.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -34140,7 +34180,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 643.6,
+        "hours_ago": 658.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -34281,7 +34321,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 597.1,
+          "hours_ago": 612.4,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -34355,20 +34395,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -34402,7 +34442,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 595.6,
+          "hours_ago": 610.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -34427,7 +34467,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 595.6,
+        "hours_ago": 610.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -34547,7 +34587,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 594.6,
+          "hours_ago": 609.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -34621,20 +34661,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -34668,7 +34708,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 546.6,
+          "hours_ago": 561.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -34693,7 +34733,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 546.6,
+        "hours_ago": 561.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -34813,7 +34853,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 546.6,
+          "hours_ago": 561.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -34955,7 +34995,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 525.1,
+          "hours_ago": 540.4,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -35029,20 +35069,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -35076,7 +35116,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 522.6,
+          "hours_ago": 537.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -35101,7 +35141,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 522.6,
+        "hours_ago": 537.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -35242,7 +35282,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 501.1,
+          "hours_ago": 516.4,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -35363,7 +35403,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 499.6,
+          "hours_ago": 514.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -35484,7 +35524,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 450.6,
+          "hours_ago": 465.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -35558,20 +35598,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -35605,7 +35645,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 449.6,
+          "hours_ago": 464.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -35630,7 +35670,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 449.6,
+        "hours_ago": 464.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -35771,7 +35811,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 428.6,
+          "hours_ago": 443.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -35845,20 +35885,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -35892,7 +35932,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 426.6,
+          "hours_ago": 441.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -35917,7 +35957,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 426.6,
+        "hours_ago": 441.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -35990,20 +36030,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -36054,7 +36094,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 378.6,
+          "hours_ago": 393.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -36078,7 +36118,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 378.6,
+          "hours_ago": 393.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -36103,7 +36143,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 378.6,
+        "hours_ago": 393.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -36244,7 +36284,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 356.6,
+          "hours_ago": 371.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -36365,7 +36405,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 331.6,
+          "hours_ago": 346.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -36507,7 +36547,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 309.1,
+          "hours_ago": 324.4,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -36581,20 +36621,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -36628,7 +36668,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 308.6,
+          "hours_ago": 323.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -36653,7 +36693,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 308.6,
+        "hours_ago": 323.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -36726,20 +36766,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -36773,7 +36813,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 284.6,
+          "hours_ago": 299.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -36788,7 +36828,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 284.6,
+        "hours_ago": 299.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": false,
@@ -36919,7 +36959,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 261.1,
+          "hours_ago": 276.4,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -37040,7 +37080,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 258.6,
+          "hours_ago": 273.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -37114,20 +37154,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -37161,7 +37201,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 236.6,
+          "hours_ago": 251.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -37176,7 +37216,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 236.6,
+        "hours_ago": 251.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": false,
@@ -37303,7 +37343,7 @@ window.GAMES_DATA = {
         "ben_saraf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 213.1,
+          "hours_ago": 228.4,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -37317,7 +37357,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 213.1,
+          "hours_ago": 228.4,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -37438,7 +37478,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 210.6,
+          "hours_ago": 225.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -37512,20 +37552,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -37559,7 +37599,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 189.1,
+          "hours_ago": 204.4,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -37584,7 +37624,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 189.1,
+        "hours_ago": 204.4,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -37704,7 +37744,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 186.6,
+          "hours_ago": 201.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -37778,20 +37818,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -37825,7 +37865,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 141.6,
+          "hours_ago": 156.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -37850,7 +37890,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 141.6,
+        "hours_ago": 156.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -37991,7 +38031,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 141.1,
+          "hours_ago": 156.4,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -38112,7 +38152,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 138.6,
+          "hours_ago": 153.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -38254,7 +38294,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 92.6,
+          "hours_ago": 107.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -38328,20 +38368,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -38375,7 +38415,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 90.6,
+          "hours_ago": 105.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -38400,7 +38440,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 90.6,
+        "hours_ago": 105.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -38520,7 +38560,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 90.6,
+          "hours_ago": 105.9,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -38658,8 +38698,8 @@ window.GAMES_DATA = {
         "ben_saraf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 45.1,
-          "is_spoiler_period": true,
+          "hours_ago": 60.4,
+          "is_spoiler_period": false,
           "stats": {
             "has_played": true,
             "minutes": "9",
@@ -38682,8 +38722,8 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 45.1,
-          "is_spoiler_period": true,
+          "hours_ago": 60.4,
+          "is_spoiler_period": false,
           "stats": {
             "has_played": true,
             "minutes": "22",
@@ -38756,20 +38796,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -38803,8 +38843,8 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 43.1,
-          "is_spoiler_period": true,
+          "hours_ago": 58.4,
+          "is_spoiler_period": false,
           "stats": {
             "has_played": true,
             "minutes": "37",
@@ -38828,8 +38868,8 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 43.1,
-        "is_spoiler_period": true,
+        "hours_ago": 58.4,
+        "is_spoiler_period": false,
         "stats": {
           "has_played": true,
           "minutes": "37",
@@ -38887,18 +38927,18 @@ window.GAMES_DATA = {
       "season_type_id": 2,
       "us_broadcast": "DAZN (YES)",
       "tv_broadcast": {
-        "channel_name": "5STARS (ערוץ 5 כוכבים)",
-        "channel_code": "5STARS",
-        "channel_number": "אפיק 59",
+        "channel_name": "טרם עודכן שידור ישראלי (זמין ב-NBA League Pass)",
+        "channel_code": "LEAGUE_PASS",
+        "channel_number": "NBA App / League Pass",
         "is_free_tier": false,
-        "tier_name": "ערוץ בתשלום נוסף (חבילת פרימיום)",
-        "tier_badge": "🔒 ערוץ בתשלום (אפיק 59)",
-        "tier_type": "PAID",
-        "is_live": true,
-        "broadcast_title": "NBA: פורטלנד  - ניו אורלינס , עונה סדירה",
-        "broadcast_time": "01:00",
-        "status": "CONFIRMED_BROADCAST",
-        "badge": "שידור חי בערוץ הספורט"
+        "tier_name": "NBA League Pass",
+        "tier_badge": "🌐 NBA League Pass",
+        "tier_type": "LEAGUE_PASS",
+        "is_live": false,
+        "broadcast_title": "",
+        "broadcast_time": "",
+        "status": "NOT_SCHEDULED_YET",
+        "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
         "is_playing": "YES",
@@ -38965,7 +39005,7 @@ window.GAMES_DATA = {
         "ben_saraf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 22.6,
+          "hours_ago": 37.9,
           "is_spoiler_period": true,
           "stats": {
             "has_played": false,
@@ -38979,7 +39019,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 22.6,
+          "hours_ago": 37.9,
           "is_spoiler_period": true,
           "stats": {
             "has_played": true,
@@ -39031,42 +39071,42 @@ window.GAMES_DATA = {
         "abbrev": "NO",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png"
       },
-      "status": "Scheduled",
-      "status_detail": "Sun, November 29th at 6:00 PM EST",
-      "is_completed": false,
+      "status": "Final",
+      "status_detail": "Final",
+      "is_completed": true,
       "season_type": "עונה סדירה (Regular Season)",
       "season_type_en": "Regular Season",
       "season_type_id": 2,
       "us_broadcast": "BlazerVision, GCSEN, Pelicans.com",
       "tv_broadcast": {
-        "channel_name": "5STARS (ערוץ 5 כוכבים)",
-        "channel_code": "5STARS",
-        "channel_number": "אפיק 59",
+        "channel_name": "טרם עודכן שידור ישראלי (זמין ב-NBA League Pass)",
+        "channel_code": "LEAGUE_PASS",
+        "channel_number": "NBA App / League Pass",
         "is_free_tier": false,
-        "tier_name": "ערוץ בתשלום נוסף (חבילת פרימיום)",
-        "tier_badge": "🔒 ערוץ בתשלום (אפיק 59)",
-        "tier_type": "PAID",
-        "is_live": true,
-        "broadcast_title": "NBA: פורטלנד  - ניו אורלינס , עונה סדירה",
-        "broadcast_time": "01:00",
-        "status": "CONFIRMED_BROADCAST",
-        "badge": "שידור חי בערוץ הספורט"
+        "tier_name": "NBA League Pass",
+        "tier_badge": "🌐 NBA League Pass",
+        "tier_type": "LEAGUE_PASS",
+        "is_live": false,
+        "broadcast_title": "",
+        "broadcast_time": "",
+        "status": "NOT_SCHEDULED_YET",
+        "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -39098,13 +39138,53 @@ window.GAMES_DATA = {
       },
       "player_boxscores": {
         "deni_avdija": {
-          "available": false,
-          "is_completed": false
+          "available": true,
+          "is_completed": true,
+          "hours_ago": 13.9,
+          "is_spoiler_period": true,
+          "stats": {
+            "has_played": true,
+            "minutes": "15",
+            "points": "7",
+            "rebounds": "7",
+            "assists": "0",
+            "steals": "0",
+            "blocks": "0",
+            "fg": "2-7",
+            "three_pt": "0-3",
+            "ft": "3-4",
+            "turnovers": "1",
+            "plus_minus": "-3",
+            "final_scores": {
+              "POR": "112",
+              "NO": "109"
+            }
+          }
         }
       },
       "player_boxscore": {
-        "available": false,
-        "is_completed": false
+        "available": true,
+        "is_completed": true,
+        "hours_ago": 13.9,
+        "is_spoiler_period": true,
+        "stats": {
+          "has_played": true,
+          "minutes": "15",
+          "points": "7",
+          "rebounds": "7",
+          "assists": "0",
+          "steals": "0",
+          "blocks": "0",
+          "fg": "2-7",
+          "three_pt": "0-3",
+          "ft": "3-4",
+          "turnovers": "1",
+          "plus_minus": "-3",
+          "final_scores": {
+            "POR": "112",
+            "NO": "109"
+          }
+        }
       }
     },
     {
@@ -39136,26 +39216,26 @@ window.GAMES_DATA = {
         "abbrev": "MIN",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png"
       },
-      "status": "Scheduled",
-      "status_detail": "Sun, November 29th at 9:00 PM EST",
-      "is_completed": false,
+      "status": "Final",
+      "status_detail": "Final",
+      "is_completed": true,
       "season_type": "עונה סדירה (Regular Season)",
       "season_type_en": "Regular Season",
       "season_type_id": 2,
       "us_broadcast": "DAZN MIN",
       "tv_broadcast": {
-        "channel_name": "5SPORT (ערוץ 5)",
-        "channel_code": "5SPORT",
-        "channel_number": "אפיק 55",
-        "is_free_tier": true,
-        "tier_name": "ערוץ פתוח בסיסי (בחינם בכל החבילות)",
-        "tier_badge": "🟢 ערוץ פתוח לכולם (אפיק 55)",
-        "tier_type": "FREE",
-        "is_live": true,
-        "broadcast_title": "NBA: גולדן סטייט - ל.א. קליפרס, עונה סדירה",
-        "broadcast_time": "03:30",
-        "status": "CONFIRMED_BROADCAST",
-        "badge": "שידור חי בערוץ הספורט"
+        "channel_name": "טרם עודכן שידור ישראלי (זמין ב-NBA League Pass)",
+        "channel_code": "LEAGUE_PASS",
+        "channel_number": "NBA App / League Pass",
+        "is_free_tier": false,
+        "tier_name": "NBA League Pass",
+        "tier_badge": "🌐 NBA League Pass",
+        "tier_type": "LEAGUE_PASS",
+        "is_live": false,
+        "broadcast_title": "",
+        "broadcast_time": "",
+        "status": "NOT_SCHEDULED_YET",
+        "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
         "is_playing": "YES",
@@ -39203,8 +39283,28 @@ window.GAMES_DATA = {
       },
       "player_boxscores": {
         "emanuel_sharp": {
-          "available": false,
-          "is_completed": false
+          "available": true,
+          "is_completed": true,
+          "hours_ago": 10.9,
+          "is_spoiler_period": true,
+          "stats": {
+            "has_played": true,
+            "minutes": "28",
+            "points": "9",
+            "rebounds": "2",
+            "assists": "2",
+            "steals": "1",
+            "blocks": "0",
+            "fg": "3-7",
+            "three_pt": "2-5",
+            "ft": "1-2",
+            "turnovers": "2",
+            "plus_minus": "-10",
+            "final_scores": {
+              "SAC": "98",
+              "MIN": "116"
+            }
+          }
         }
       }
     },
@@ -39253,8 +39353,8 @@ window.GAMES_DATA = {
         "tier_badge": "🟢 ערוץ פתוח לכולם (אפיק 55)",
         "tier_type": "FREE",
         "is_live": true,
-        "broadcast_title": "NBA: גולדן סטייט - ל.א. קליפרס, עונה סדירה",
-        "broadcast_time": "03:30",
+        "broadcast_title": "NBA: יוסטון - לוס אנג׳לס לייקרס, עונה סדירה",
+        "broadcast_time": "02:30",
         "status": "CONFIRMED_BROADCAST",
         "badge": "שידור חי בערוץ הספורט"
       },
@@ -39482,20 +39582,20 @@ window.GAMES_DATA = {
         "badge": "שידור חי בערוץ הספורט"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -39810,20 +39910,20 @@ window.GAMES_DATA = {
         "badge": "שידור חי בערוץ הספורט"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -39915,20 +40015,20 @@ window.GAMES_DATA = {
         "badge": "שידור חי בערוץ הספורט"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -40466,20 +40566,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -40916,20 +41016,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -41244,20 +41344,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -41572,20 +41672,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -42001,20 +42101,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -42148,20 +42248,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -42476,20 +42576,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -42926,20 +43026,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -43031,20 +43131,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -43645,20 +43745,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -43973,20 +44073,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -44301,20 +44401,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -44528,20 +44628,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -44957,20 +45057,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -45407,20 +45507,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -45613,20 +45713,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -45941,20 +46041,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -46189,20 +46289,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -46395,20 +46495,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -46601,20 +46701,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -47051,20 +47151,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -47379,20 +47479,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -47707,20 +47807,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -48035,20 +48135,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -48586,20 +48686,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -48813,20 +48913,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -49040,20 +49140,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -49246,20 +49346,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -49797,20 +49897,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -50024,20 +50124,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -50230,20 +50330,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -50659,20 +50759,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -50987,20 +51087,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -51092,20 +51192,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -51420,20 +51520,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -51748,20 +51848,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -52177,20 +52277,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -52505,20 +52605,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -52732,20 +52832,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -53060,20 +53160,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -53266,20 +53366,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -53716,20 +53816,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -53821,20 +53921,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -54372,20 +54472,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -54801,20 +54901,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -55129,20 +55229,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -55457,20 +55557,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -55705,20 +55805,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -56033,20 +56133,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -56361,20 +56461,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -56466,20 +56566,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -57017,20 +57117,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -57345,20 +57445,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -57673,20 +57773,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -57900,20 +58000,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -58552,20 +58652,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -58779,20 +58879,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -59107,20 +59207,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "players": [
         {
@@ -59264,11 +59364,11 @@ window.GAMES_DATA = {
     }
   ],
   "deni_status": {
-    "status": "Active",
-    "is_playing": "YES",
-    "detail": "Healthy / No injuries reported",
-    "source": "ESPN / NBA Official Roster",
-    "last_updated": "2026-11-29T21:33:27.838847+00:00"
+    "status": "Day-To-Day",
+    "is_playing": "GTD",
+    "detail": "Injured",
+    "source": "ESPN / NBA Official Injury Feed",
+    "last_updated": "2026-11-30T12:52:30.501258+00:00"
   },
   "total_games": 85,
   "games": [
@@ -59323,20 +59423,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": true,
@@ -59350,7 +59450,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1267.6,
+        "hours_ago": 1282.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -59423,20 +59523,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": true,
@@ -59450,7 +59550,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1153.6,
+        "hours_ago": 1168.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -59523,20 +59623,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": true,
@@ -59550,7 +59650,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1123.6,
+        "hours_ago": 1138.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -59623,20 +59723,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": true,
@@ -59650,7 +59750,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1051.6,
+        "hours_ago": 1066.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -59723,20 +59823,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -59750,7 +59850,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 931.6,
+        "hours_ago": 946.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -59823,20 +59923,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -59850,7 +59950,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 883.6,
+        "hours_ago": 898.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -59923,20 +60023,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -59950,7 +60050,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 786.6,
+        "hours_ago": 801.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -60023,20 +60123,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -60050,7 +60150,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 739.6,
+        "hours_ago": 754.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -60123,20 +60223,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -60150,7 +60250,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 698.6,
+        "hours_ago": 713.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -60223,20 +60323,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -60250,7 +60350,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 643.6,
+        "hours_ago": 658.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -60323,20 +60423,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -60350,7 +60450,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 595.6,
+        "hours_ago": 610.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -60423,20 +60523,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -60450,7 +60550,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 546.6,
+        "hours_ago": 561.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -60523,20 +60623,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -60550,7 +60650,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 522.6,
+        "hours_ago": 537.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -60623,20 +60723,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -60650,7 +60750,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 449.6,
+        "hours_ago": 464.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -60723,20 +60823,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -60750,7 +60850,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 426.6,
+        "hours_ago": 441.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -60823,20 +60923,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -60850,7 +60950,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 378.6,
+        "hours_ago": 393.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -60923,20 +61023,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -60950,7 +61050,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 308.6,
+        "hours_ago": 323.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -61023,20 +61123,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -61050,7 +61150,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 284.6,
+        "hours_ago": 299.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": false,
@@ -61113,20 +61213,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -61140,7 +61240,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 236.6,
+        "hours_ago": 251.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": false,
@@ -61203,20 +61303,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -61230,7 +61330,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 189.1,
+        "hours_ago": 204.4,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -61303,20 +61403,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -61330,7 +61430,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 141.6,
+        "hours_ago": 156.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -61403,20 +61503,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -61430,7 +61530,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 90.6,
+        "hours_ago": 105.9,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -61503,20 +61603,20 @@ window.GAMES_DATA = {
         "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -61530,8 +61630,8 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 43.1,
-        "is_spoiler_period": true,
+        "hours_ago": 58.4,
+        "is_spoiler_period": false,
         "stats": {
           "has_played": true,
           "minutes": "37",
@@ -61581,42 +61681,42 @@ window.GAMES_DATA = {
         "abbrev": "NO",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png"
       },
-      "status": "Scheduled",
-      "status_detail": "Sun, November 29th at 6:00 PM EST",
-      "is_completed": false,
+      "status": "Final",
+      "status_detail": "Final",
+      "is_completed": true,
       "season_type": "עונה סדירה (Regular Season)",
       "season_type_en": "Regular Season",
       "season_type_id": 2,
       "us_broadcast": "BlazerVision, GCSEN, Pelicans.com",
       "tv_broadcast": {
-        "channel_name": "5STARS (ערוץ 5 כוכבים)",
-        "channel_code": "5STARS",
-        "channel_number": "אפיק 59",
+        "channel_name": "טרם עודכן שידור ישראלי (זמין ב-NBA League Pass)",
+        "channel_code": "LEAGUE_PASS",
+        "channel_number": "NBA App / League Pass",
         "is_free_tier": false,
-        "tier_name": "ערוץ בתשלום נוסף (חבילת פרימיום)",
-        "tier_badge": "🔒 ערוץ בתשלום (אפיק 59)",
-        "tier_type": "PAID",
-        "is_live": true,
-        "broadcast_title": "NBA: פורטלנד  - ניו אורלינס , עונה סדירה",
-        "broadcast_time": "01:00",
-        "status": "CONFIRMED_BROADCAST",
-        "badge": "שידור חי בערוץ הספורט"
+        "tier_name": "NBA League Pass",
+        "tier_badge": "🌐 NBA League Pass",
+        "tier_type": "LEAGUE_PASS",
+        "is_live": false,
+        "broadcast_title": "",
+        "broadcast_time": "",
+        "status": "NOT_SCHEDULED_YET",
+        "badge": "League Pass / טרם פורסם"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -61628,8 +61728,28 @@ window.GAMES_DATA = {
         "channel_url": "https://www.youtube.com/@PiniBarel"
       },
       "player_boxscore": {
-        "available": false,
-        "is_completed": false
+        "available": true,
+        "is_completed": true,
+        "hours_ago": 13.9,
+        "is_spoiler_period": true,
+        "stats": {
+          "has_played": true,
+          "minutes": "15",
+          "points": "7",
+          "rebounds": "7",
+          "assists": "0",
+          "steals": "0",
+          "blocks": "0",
+          "fg": "2-7",
+          "three_pt": "0-3",
+          "ft": "3-4",
+          "turnovers": "1",
+          "plus_minus": "-3",
+          "final_scores": {
+            "POR": "112",
+            "NO": "109"
+          }
+        }
       }
     },
     {
@@ -61683,20 +61803,20 @@ window.GAMES_DATA = {
         "badge": "שידור חי בערוץ הספורט"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -61763,20 +61883,20 @@ window.GAMES_DATA = {
         "badge": "שידור חי בערוץ הספורט"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -61843,20 +61963,20 @@ window.GAMES_DATA = {
         "badge": "שידור חי בערוץ הספורט"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -61923,20 +62043,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -62003,20 +62123,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -62083,20 +62203,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -62163,20 +62283,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -62243,20 +62363,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -62323,20 +62443,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -62403,20 +62523,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -62483,20 +62603,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -62563,20 +62683,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -62643,20 +62763,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -62723,20 +62843,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -62803,20 +62923,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -62883,20 +63003,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -62963,20 +63083,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -63043,20 +63163,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -63123,20 +63243,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -63203,20 +63323,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -63283,20 +63403,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -63363,20 +63483,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -63443,20 +63563,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -63523,20 +63643,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -63603,20 +63723,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -63683,20 +63803,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -63763,20 +63883,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -63843,20 +63963,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -63923,20 +64043,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -64003,20 +64123,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -64083,20 +64203,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -64163,20 +64283,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -64243,20 +64363,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -64323,20 +64443,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -64403,20 +64523,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -64483,20 +64603,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -64563,20 +64683,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -64643,20 +64763,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -64723,20 +64843,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -64803,20 +64923,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -64883,20 +65003,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -64963,20 +65083,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -65043,20 +65163,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -65123,20 +65243,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -65203,20 +65323,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -65283,20 +65403,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -65363,20 +65483,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -65443,20 +65563,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -65523,20 +65643,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -65603,20 +65723,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -65683,20 +65803,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -65763,20 +65883,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -65843,20 +65963,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -65923,20 +66043,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -66003,20 +66123,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -66083,20 +66203,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -66163,20 +66283,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -66243,20 +66363,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -66323,20 +66443,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -66403,20 +66523,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
@@ -66483,20 +66603,20 @@ window.GAMES_DATA = {
         "badge": "עתידי"
       },
       "player_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "deni_status": {
-        "is_playing": "YES",
-        "status": "Active",
-        "detail": "Healthy / No injuries reported",
-        "source": "ESPN / NBA Official Roster",
-        "badge_icon": "✅",
-        "badge_text": "כשיר ומשחק (Available)"
+        "is_playing": "GTD",
+        "status": "Day-To-Day",
+        "detail": "Injured",
+        "source": "ESPN / NBA Official Injury Feed",
+        "badge_icon": "🟡",
+        "badge_text": "בספק (Day-To-Day)"
       },
       "pini_summary": {
         "has_summary": false,
