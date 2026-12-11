@@ -1,12 +1,21 @@
 {
-  "last_updated": "2026-12-11T05:00:08.218964+02:00",
-  "last_updated_display": "11/12/2026 05:00:08",
+  "last_updated": "2026-12-11T21:18:31.972293+02:00",
+  "last_updated_display": "11/12/2026 21:18:31",
   "pini_channel": {
     "channel_name": "ספורט באיכות גבוהה (פיני בראל)",
     "series_name": "מעקבדיה",
     "channel_url": "https://www.youtube.com/@PiniBarel",
-    "total_recent_videos": 52,
+    "total_recent_videos": 53,
     "recent_videos": [
+      {
+        "title": "ברוקלין וניו אורלינס עם טרייד ענק | דני וולף ממשיך להתפוצץ",
+        "link": "https://www.youtube.com/watch?v=ahei66PPDbs",
+        "video_id": "ahei66PPDbs",
+        "thumbnail": "https://img.youtube.com/vi/ahei66PPDbs/mqdefault.jpg",
+        "published_date": "2026-12-11",
+        "published_full": "2026-12-11T12:29:51+00:00",
+        "is_nba": true
+      },
       {
         "title": "דני אבדיה ופורטלנד אחרי ההפסד לממפיס | הזמן לדאוג או פאניקה מיותרת",
         "link": "https://www.youtube.com/watch?v=gW8giBuGbPQ",
@@ -499,7 +508,7 @@
         "is_playing": "YES",
         "detail": "Healthy / No injuries reported",
         "source": "ESPN / NBA Official Roster",
-        "last_updated": "2026-12-11T03:00:17.165495+00:00"
+        "last_updated": "2026-12-11T19:18:42.872086+00:00"
       },
       "total_games": 86,
       "games": [
@@ -581,7 +590,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1537.0,
+            "hours_ago": 1553.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -681,7 +690,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1423.0,
+            "hours_ago": 1439.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -781,7 +790,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1393.0,
+            "hours_ago": 1409.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -881,7 +890,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1321.0,
+            "hours_ago": 1337.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -981,7 +990,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1201.0,
+            "hours_ago": 1217.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -1081,7 +1090,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1153.0,
+            "hours_ago": 1169.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -1181,7 +1190,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1056.0,
+            "hours_ago": 1072.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -1281,7 +1290,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1009.0,
+            "hours_ago": 1025.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -1381,7 +1390,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 968.0,
+            "hours_ago": 984.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -1481,7 +1490,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 913.0,
+            "hours_ago": 929.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -1581,7 +1590,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 865.0,
+            "hours_ago": 881.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -1681,7 +1690,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 816.0,
+            "hours_ago": 832.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -1781,7 +1790,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 792.0,
+            "hours_ago": 808.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -1881,7 +1890,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 719.0,
+            "hours_ago": 735.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -1981,7 +1990,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 696.0,
+            "hours_ago": 712.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -2081,7 +2090,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 648.0,
+            "hours_ago": 664.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -2181,7 +2190,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 578.0,
+            "hours_ago": 594.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -2281,7 +2290,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 554.0,
+            "hours_ago": 570.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -2371,7 +2380,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 506.0,
+            "hours_ago": 522.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -2461,7 +2470,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 458.5,
+            "hours_ago": 474.8,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -2561,7 +2570,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 411.0,
+            "hours_ago": 427.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -2661,7 +2670,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 360.0,
+            "hours_ago": 376.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -2761,7 +2770,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 312.5,
+            "hours_ago": 328.8,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -2861,7 +2870,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 268.0,
+            "hours_ago": 284.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -2961,7 +2970,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 215.0,
+            "hours_ago": 231.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -3061,7 +3070,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 168.0,
+            "hours_ago": 184.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -3161,7 +3170,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 120.0,
+            "hours_ago": 136.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -3212,9 +3221,9 @@
             "abbrev": "POR",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png"
           },
-          "status": "In Progress",
-          "status_detail": "3:22 - 3rd Quarter",
-          "is_completed": false,
+          "status": "Final",
+          "status_detail": "Final",
+          "is_completed": true,
           "season_type": "עונה סדירה (Regular Season)",
           "season_type_en": "Regular Season",
           "season_type_id": 2,
@@ -3228,7 +3237,7 @@
             "tier_badge": "🟢 ערוץ פתוח לכולם (אפיק 55)",
             "tier_type": "FREE",
             "is_live": true,
-            "broadcast_title": "NBA: דאלאס - פורטלנד",
+            "broadcast_title": "גביע NBA: בוסטון סלטיקס - סן אנטוניו ספרס",
             "broadcast_time": "03:00",
             "status": "CONFIRMED_BROADCAST",
             "badge": "שידור חי בערוץ הספורט"
@@ -3259,8 +3268,28 @@
             "channel_url": "https://www.youtube.com/@PiniBarel"
           },
           "player_boxscore": {
-            "available": false,
-            "is_completed": false
+            "available": true,
+            "is_completed": true,
+            "hours_ago": 18.3,
+            "is_spoiler_period": true,
+            "stats": {
+              "has_played": true,
+              "minutes": "33",
+              "points": "27",
+              "rebounds": "9",
+              "assists": "4",
+              "steals": "2",
+              "blocks": "0",
+              "fg": "9-20",
+              "three_pt": "3-10",
+              "ft": "6-8",
+              "turnovers": "11",
+              "plus_minus": "-9",
+              "final_scores": {
+                "DAL": "129",
+                "POR": "95"
+              }
+            }
           }
         },
         {
@@ -7905,52 +7934,52 @@
         }
       ],
       "next_game": {
-        "id": "401938765",
-        "name": "Portland Trail Blazers at Dallas Mavericks",
-        "short_name": "POR @ DAL",
-        "utc_date": "2026-12-11T01:00Z",
-        "date_il": "2026-12-11",
-        "time_il": "03:00",
-        "display_datetime_il": "11/12/2026 03:00",
-        "day_name_en": "Friday",
-        "day_name_he": "יום שישי",
-        "is_home": false,
+        "id": "401910097",
+        "name": "Atlanta Hawks at Portland Trail Blazers",
+        "short_name": "ATL @ POR",
+        "utc_date": "2026-12-13T03:00Z",
+        "date_il": "2026-12-13",
+        "time_il": "05:00",
+        "display_datetime_il": "13/12/2026 05:00",
+        "day_name_en": "Sunday",
+        "day_name_he": "יום ראשון",
+        "is_home": true,
         "opponent": {
-          "id": "6",
-          "name": "Dallas Mavericks",
-          "abbrev": "DAL",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png"
+          "id": "1",
+          "name": "Atlanta Hawks",
+          "abbrev": "ATL",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png"
         },
         "home_team": {
-          "id": "6",
-          "name": "Dallas Mavericks",
-          "abbrev": "DAL",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png"
-        },
-        "away_team": {
           "id": "22",
           "name": "Portland Trail Blazers",
           "abbrev": "POR",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png"
         },
-        "status": "In Progress",
-        "status_detail": "3:22 - 3rd Quarter",
+        "away_team": {
+          "id": "1",
+          "name": "Atlanta Hawks",
+          "abbrev": "ATL",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png"
+        },
+        "status": "Scheduled",
+        "status_detail": "Sat, December 12th at 10:00 PM EST",
         "is_completed": false,
         "season_type": "עונה סדירה (Regular Season)",
         "season_type_en": "Regular Season",
         "season_type_id": 2,
-        "us_broadcast": "KFAA-TV, MavsTV, KUNP 16, BlazerVision",
+        "us_broadcast": "KUNP 16, BlazerVision",
         "tv_broadcast": {
-          "channel_name": "5SPORT (ערוץ 5)",
-          "channel_code": "5SPORT",
-          "channel_number": "אפיק 55",
-          "is_free_tier": true,
-          "tier_name": "ערוץ פתוח בסיסי (בחינם בכל החבילות)",
-          "tier_badge": "🟢 ערוץ פתוח לכולם (אפיק 55)",
-          "tier_type": "FREE",
+          "channel_name": "5STARS (ערוץ 5 כוכבים)",
+          "channel_code": "5STARS",
+          "channel_number": "אפיק 59",
+          "is_free_tier": false,
+          "tier_name": "ערוץ בתשלום נוסף (חבילת פרימיום)",
+          "tier_badge": "🔒 ערוץ בתשלום (אפיק 59)",
+          "tier_type": "PAID",
           "is_live": true,
-          "broadcast_title": "NBA: דאלאס - פורטלנד",
-          "broadcast_time": "03:00",
+          "broadcast_title": "NBA: פורטלנד - אטלנטה, עונה סדירה",
+          "broadcast_time": "05:00",
           "status": "CONFIRMED_BROADCAST",
           "badge": "שידור חי בערוץ הספורט"
         },
@@ -8006,7 +8035,7 @@
         "is_playing": "YES",
         "detail": "Healthy / No injuries reported",
         "source": "ESPN / NBA Official Roster",
-        "last_updated": "2026-12-11T03:00:17.422179+00:00"
+        "last_updated": "2026-12-11T19:18:43.094675+00:00"
       },
       "total_games": 86,
       "games": [
@@ -8088,7 +8117,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1564.0,
+            "hours_ago": 1580.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -8188,7 +8217,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1515.5,
+            "hours_ago": 1531.8,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -8288,7 +8317,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1420.0,
+            "hours_ago": 1436.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -8388,7 +8417,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1371.5,
+            "hours_ago": 1387.8,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -8478,7 +8507,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1203.5,
+            "hours_ago": 1219.8,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -8568,7 +8597,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1131.5,
+            "hours_ago": 1147.8,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -8658,7 +8687,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1109.0,
+            "hours_ago": 1125.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -9638,7 +9667,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 482.5,
+            "hours_ago": 498.8,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -9888,7 +9917,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 314.5,
+            "hours_ago": 330.8,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -9988,7 +10017,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 292.0,
+            "hours_ago": 308.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -10078,7 +10107,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 242.5,
+            "hours_ago": 258.8,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -10279,9 +10308,9 @@
             "abbrev": "NO",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png"
           },
-          "status": "In Progress",
-          "status_detail": "5.1 - 4th Quarter",
-          "is_completed": false,
+          "status": "Final",
+          "status_detail": "Final/OT",
+          "is_completed": true,
           "season_type": "עונה סדירה (Regular Season)",
           "season_type_en": "Regular Season",
           "season_type_id": 2,
@@ -10295,7 +10324,7 @@
             "tier_badge": "🟢 ערוץ פתוח לכולם (אפיק 55)",
             "tier_type": "FREE",
             "is_live": true,
-            "broadcast_title": "NBA: דאלאס - פורטלנד",
+            "broadcast_title": "גביע NBA: בוסטון סלטיקס - סן אנטוניו ספרס",
             "broadcast_time": "03:00",
             "status": "CONFIRMED_BROADCAST",
             "badge": "שידור חי בערוץ הספורט"
@@ -10327,7 +10356,7 @@
           },
           "player_boxscore": {
             "available": false,
-            "is_completed": false
+            "is_completed": true
           }
         },
         {
@@ -15052,21 +15081,21 @@
         }
       ],
       "next_game": {
-        "id": "401937110",
-        "name": "New Orleans Pelicans at Brooklyn Nets",
-        "short_name": "NO @ BKN",
-        "utc_date": "2026-12-11T00:30Z",
-        "date_il": "2026-12-11",
-        "time_il": "02:30",
-        "display_datetime_il": "11/12/2026 02:30",
-        "day_name_en": "Friday",
-        "day_name_he": "יום שישי",
+        "id": "401910098",
+        "name": "Boston Celtics at Brooklyn Nets",
+        "short_name": "BOS @ BKN",
+        "utc_date": "2026-12-13T20:00Z",
+        "date_il": "2026-12-13",
+        "time_il": "22:00",
+        "display_datetime_il": "13/12/2026 22:00",
+        "day_name_en": "Sunday",
+        "day_name_he": "יום ראשון",
         "is_home": true,
         "opponent": {
-          "id": "3",
-          "name": "New Orleans Pelicans",
-          "abbrev": "NO",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png"
+          "id": "2",
+          "name": "Boston Celtics",
+          "abbrev": "BOS",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png"
         },
         "home_team": {
           "id": "17",
@@ -15075,18 +15104,18 @@
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png"
         },
         "away_team": {
-          "id": "3",
-          "name": "New Orleans Pelicans",
-          "abbrev": "NO",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png"
+          "id": "2",
+          "name": "Boston Celtics",
+          "abbrev": "BOS",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png"
         },
-        "status": "In Progress",
-        "status_detail": "5.1 - 4th Quarter",
+        "status": "Scheduled",
+        "status_detail": "Sun, December 13th at 3:00 PM EST",
         "is_completed": false,
         "season_type": "עונה סדירה (Regular Season)",
         "season_type_en": "Regular Season",
         "season_type_id": 2,
-        "us_broadcast": "DAZN (YES), GCSEN, Pelicans.com",
+        "us_broadcast": "DAZN (YES)",
         "tv_broadcast": {
           "channel_name": "5SPORT (ערוץ 5)",
           "channel_code": "5SPORT",
@@ -15096,7 +15125,7 @@
           "tier_badge": "🟢 ערוץ פתוח לכולם (אפיק 55)",
           "tier_type": "FREE",
           "is_live": true,
-          "broadcast_title": "NBA: דאלאס - פורטלנד",
+          "broadcast_title": "גביע NBA: בוסטון סלטיקס - סן אנטוניו ספרס",
           "broadcast_time": "03:00",
           "status": "CONFIRMED_BROADCAST",
           "badge": "שידור חי בערוץ הספורט"
@@ -15153,7 +15182,7 @@
         "is_playing": "YES",
         "detail": "Healthy / No injuries reported",
         "source": "ESPN / NBA Official Roster",
-        "last_updated": "2026-12-11T03:00:17.577040+00:00"
+        "last_updated": "2026-12-11T19:18:43.197803+00:00"
       },
       "total_games": 86,
       "games": [
@@ -15235,7 +15264,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1564.0,
+            "hours_ago": 1580.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -15335,7 +15364,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1515.5,
+            "hours_ago": 1531.8,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -15435,7 +15464,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1420.0,
+            "hours_ago": 1436.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -15535,7 +15564,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1371.5,
+            "hours_ago": 1387.8,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -15635,7 +15664,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1203.5,
+            "hours_ago": 1219.8,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -15725,7 +15754,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1131.5,
+            "hours_ago": 1147.8,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -15815,7 +15844,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1109.0,
+            "hours_ago": 1125.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -15915,7 +15944,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1059.5,
+            "hours_ago": 1075.8,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -16005,7 +16034,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 987.5,
+            "hours_ago": 1003.8,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -16105,7 +16134,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 941.0,
+            "hours_ago": 957.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -16195,7 +16224,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 914.5,
+            "hours_ago": 930.8,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -16285,7 +16314,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 866.5,
+            "hours_ago": 882.8,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -16385,7 +16414,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 794.5,
+            "hours_ago": 810.8,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -16485,7 +16514,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 770.5,
+            "hours_ago": 786.8,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -16585,7 +16614,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 698.0,
+            "hours_ago": 714.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -16685,7 +16714,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 626.0,
+            "hours_ago": 642.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -16785,7 +16814,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 578.5,
+            "hours_ago": 594.8,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -16885,7 +16914,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 530.5,
+            "hours_ago": 546.8,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -16985,7 +17014,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 482.5,
+            "hours_ago": 498.8,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -17085,7 +17114,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 410.5,
+            "hours_ago": 426.8,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -17185,7 +17214,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 362.0,
+            "hours_ago": 378.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -17285,7 +17314,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 314.5,
+            "hours_ago": 330.8,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -17385,7 +17414,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 292.0,
+            "hours_ago": 308.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -17485,7 +17514,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 242.5,
+            "hours_ago": 258.8,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -17585,7 +17614,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 194.0,
+            "hours_ago": 210.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -17685,7 +17714,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 74.0,
+            "hours_ago": 90.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -17736,9 +17765,9 @@
             "abbrev": "NO",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png"
           },
-          "status": "In Progress",
-          "status_detail": "5.1 - 4th Quarter",
-          "is_completed": false,
+          "status": "Final",
+          "status_detail": "Final/OT",
+          "is_completed": true,
           "season_type": "עונה סדירה (Regular Season)",
           "season_type_en": "Regular Season",
           "season_type_id": 2,
@@ -17752,7 +17781,7 @@
             "tier_badge": "🟢 ערוץ פתוח לכולם (אפיק 55)",
             "tier_type": "FREE",
             "is_live": true,
-            "broadcast_title": "NBA: דאלאס - פורטלנד",
+            "broadcast_title": "גביע NBA: בוסטון סלטיקס - סן אנטוניו ספרס",
             "broadcast_time": "03:00",
             "status": "CONFIRMED_BROADCAST",
             "badge": "שידור חי בערוץ הספורט"
@@ -17783,8 +17812,28 @@
             "channel_url": "https://www.youtube.com/@PiniBarel"
           },
           "player_boxscore": {
-            "available": false,
-            "is_completed": false
+            "available": true,
+            "is_completed": true,
+            "hours_ago": 18.8,
+            "is_spoiler_period": true,
+            "stats": {
+              "has_played": true,
+              "minutes": "33",
+              "points": "21",
+              "rebounds": "12",
+              "assists": "5",
+              "steals": "1",
+              "blocks": "1",
+              "fg": "6-11",
+              "three_pt": "6-10",
+              "ft": "3-4",
+              "turnovers": "1",
+              "plus_minus": "+15",
+              "final_scores": {
+                "BKN": "121",
+                "NO": "116"
+              }
+            }
           }
         },
         {
@@ -22509,21 +22558,21 @@
         }
       ],
       "next_game": {
-        "id": "401937110",
-        "name": "New Orleans Pelicans at Brooklyn Nets",
-        "short_name": "NO @ BKN",
-        "utc_date": "2026-12-11T00:30Z",
-        "date_il": "2026-12-11",
-        "time_il": "02:30",
-        "display_datetime_il": "11/12/2026 02:30",
-        "day_name_en": "Friday",
-        "day_name_he": "יום שישי",
+        "id": "401910098",
+        "name": "Boston Celtics at Brooklyn Nets",
+        "short_name": "BOS @ BKN",
+        "utc_date": "2026-12-13T20:00Z",
+        "date_il": "2026-12-13",
+        "time_il": "22:00",
+        "display_datetime_il": "13/12/2026 22:00",
+        "day_name_en": "Sunday",
+        "day_name_he": "יום ראשון",
         "is_home": true,
         "opponent": {
-          "id": "3",
-          "name": "New Orleans Pelicans",
-          "abbrev": "NO",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png"
+          "id": "2",
+          "name": "Boston Celtics",
+          "abbrev": "BOS",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png"
         },
         "home_team": {
           "id": "17",
@@ -22532,18 +22581,18 @@
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png"
         },
         "away_team": {
-          "id": "3",
-          "name": "New Orleans Pelicans",
-          "abbrev": "NO",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png"
+          "id": "2",
+          "name": "Boston Celtics",
+          "abbrev": "BOS",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png"
         },
-        "status": "In Progress",
-        "status_detail": "5.1 - 4th Quarter",
+        "status": "Scheduled",
+        "status_detail": "Sun, December 13th at 3:00 PM EST",
         "is_completed": false,
         "season_type": "עונה סדירה (Regular Season)",
         "season_type_en": "Regular Season",
         "season_type_id": 2,
-        "us_broadcast": "DAZN (YES), GCSEN, Pelicans.com",
+        "us_broadcast": "DAZN (YES)",
         "tv_broadcast": {
           "channel_name": "5SPORT (ערוץ 5)",
           "channel_code": "5SPORT",
@@ -22553,7 +22602,7 @@
           "tier_badge": "🟢 ערוץ פתוח לכולם (אפיק 55)",
           "tier_type": "FREE",
           "is_live": true,
-          "broadcast_title": "NBA: דאלאס - פורטלנד",
+          "broadcast_title": "גביע NBA: בוסטון סלטיקס - סן אנטוניו ספרס",
           "broadcast_time": "03:00",
           "status": "CONFIRMED_BROADCAST",
           "badge": "שידור חי בערוץ הספורט"
@@ -22610,7 +22659,7 @@
         "is_playing": "YES",
         "detail": "Healthy / No injuries reported",
         "source": "ESPN / NBA Official Roster",
-        "last_updated": "2026-12-11T03:00:17.721508+00:00"
+        "last_updated": "2026-12-11T19:18:43.598822+00:00"
       },
       "total_games": 87,
       "games": [
@@ -22692,7 +22741,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1585.0,
+            "hours_ago": 1601.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -22792,7 +22841,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1512.3,
+            "hours_ago": 1528.6,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -22892,7 +22941,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1466.5,
+            "hours_ago": 1482.8,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -22992,7 +23041,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1393.0,
+            "hours_ago": 1409.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -23092,7 +23141,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1323.0,
+            "hours_ago": 1339.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -23192,7 +23241,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1200.5,
+            "hours_ago": 1216.8,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -23292,7 +23341,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1153.0,
+            "hours_ago": 1169.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -23392,7 +23441,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1106.0,
+            "hours_ago": 1122.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -23492,7 +23541,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1059.0,
+            "hours_ago": 1075.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -23592,7 +23641,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1011.0,
+            "hours_ago": 1027.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -23692,7 +23741,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 963.0,
+            "hours_ago": 979.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -23792,7 +23841,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 914.0,
+            "hours_ago": 930.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -23892,7 +23941,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 864.0,
+            "hours_ago": 880.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -23992,7 +24041,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 816.0,
+            "hours_ago": 832.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -24092,7 +24141,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 769.0,
+            "hours_ago": 785.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -24192,7 +24241,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 720.0,
+            "hours_ago": 736.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -24292,7 +24341,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 648.0,
+            "hours_ago": 664.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -24392,7 +24441,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 601.0,
+            "hours_ago": 617.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -24492,7 +24541,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 528.0,
+            "hours_ago": 544.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -24592,7 +24641,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 480.0,
+            "hours_ago": 496.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -24692,7 +24741,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 456.0,
+            "hours_ago": 472.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -24792,7 +24841,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 408.0,
+            "hours_ago": 424.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -24892,7 +24941,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 360.0,
+            "hours_ago": 376.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -24992,7 +25041,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 265.0,
+            "hours_ago": 281.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -25092,7 +25141,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 240.0,
+            "hours_ago": 256.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -25192,7 +25241,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 193.0,
+            "hours_ago": 209.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -25292,7 +25341,7 @@
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 97.0,
+            "hours_ago": 113.3,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -25343,24 +25392,24 @@
             "abbrev": "MIN",
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png"
           },
-          "status": "Scheduled",
-          "status_detail": "Thu, December 10th at 10:00 PM EST",
-          "is_completed": false,
+          "status": "Final",
+          "status_detail": "Final",
+          "is_completed": true,
           "season_type": "עונה סדירה (Regular Season)",
           "season_type_en": "Regular Season",
           "season_type_id": 2,
           "us_broadcast": "DAZN MIN",
           "tv_broadcast": {
-            "channel_name": "5LIVE (ערוץ 5 לייב)",
-            "channel_code": "5LIVE",
-            "channel_number": "אפיק 58",
+            "channel_name": "5MAX (ערוץ 5 מקס)",
+            "channel_code": "5MAX",
+            "channel_number": "אפיק 60",
             "is_free_tier": false,
-            "tier_name": "ערוץ בתשלום נוסף (חבילת פרימיום)",
-            "tier_badge": "🔒 ערוץ בתשלום (אפיק 58)",
+            "tier_name": "ערוץ בתשלום נוסף",
+            "tier_badge": "🔒 ערוץ בתשלום (אפיק 60)",
             "tier_type": "PAID",
             "is_live": true,
-            "broadcast_title": "NFL - ליגת הפוטבול האמריקאית: ניו אינגלנד פטריוטס - מינסוטה וייקינגס, מחזור 14",
-            "broadcast_time": "03:15",
+            "broadcast_title": "NHL ליגת ההוקי האמריקאית: סן חוזה שארקס - לוס אנג׳לס קינגס",
+            "broadcast_time": "05:00",
             "status": "CONFIRMED_BROADCAST",
             "badge": "שידור חי בערוץ הספורט"
           },
@@ -25390,8 +25439,28 @@
             "channel_url": "https://www.youtube.com/@PiniBarel"
           },
           "player_boxscore": {
-            "available": false,
-            "is_completed": false
+            "available": true,
+            "is_completed": true,
+            "hours_ago": 16.3,
+            "is_spoiler_period": true,
+            "stats": {
+              "has_played": true,
+              "minutes": "11",
+              "points": "9",
+              "rebounds": "1",
+              "assists": "0",
+              "steals": "1",
+              "blocks": "0",
+              "fg": "2-4",
+              "three_pt": "1-2",
+              "ft": "4-4",
+              "turnovers": "0",
+              "plus_minus": "+10",
+              "final_scores": {
+                "SAC": "109",
+                "MIN": "106"
+              }
+            }
           }
         },
         {
@@ -30116,21 +30185,21 @@
         }
       ],
       "next_game": {
-        "id": "401937116",
-        "name": "Minnesota Timberwolves at Sacramento Kings",
-        "short_name": "MIN @ SAC",
-        "utc_date": "2026-12-11T03:00Z",
-        "date_il": "2026-12-11",
-        "time_il": "05:00",
-        "display_datetime_il": "11/12/2026 05:00",
-        "day_name_en": "Friday",
-        "day_name_he": "יום שישי",
+        "id": "401910103",
+        "name": "New Orleans Pelicans at Sacramento Kings",
+        "short_name": "NO @ SAC",
+        "utc_date": "2026-12-14T02:00Z",
+        "date_il": "2026-12-14",
+        "time_il": "04:00",
+        "display_datetime_il": "14/12/2026 04:00",
+        "day_name_en": "Monday",
+        "day_name_he": "יום שני",
         "is_home": true,
         "opponent": {
-          "id": "16",
-          "name": "Minnesota Timberwolves",
-          "abbrev": "MIN",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png"
+          "id": "3",
+          "name": "New Orleans Pelicans",
+          "abbrev": "NO",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png"
         },
         "home_team": {
           "id": "23",
@@ -30139,29 +30208,29 @@
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png"
         },
         "away_team": {
-          "id": "16",
-          "name": "Minnesota Timberwolves",
-          "abbrev": "MIN",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png"
+          "id": "3",
+          "name": "New Orleans Pelicans",
+          "abbrev": "NO",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png"
         },
         "status": "Scheduled",
-        "status_detail": "Thu, December 10th at 10:00 PM EST",
+        "status_detail": "Sun, December 13th at 9:00 PM EST",
         "is_completed": false,
         "season_type": "עונה סדירה (Regular Season)",
         "season_type_en": "Regular Season",
         "season_type_id": 2,
-        "us_broadcast": "DAZN MIN",
+        "us_broadcast": "GCSEN, Pelicans.com",
         "tv_broadcast": {
-          "channel_name": "5LIVE (ערוץ 5 לייב)",
-          "channel_code": "5LIVE",
-          "channel_number": "אפיק 58",
-          "is_free_tier": false,
-          "tier_name": "ערוץ בתשלום נוסף (חבילת פרימיום)",
-          "tier_badge": "🔒 ערוץ בתשלום (אפיק 58)",
-          "tier_type": "PAID",
+          "channel_name": "5SPORT (ערוץ 5)",
+          "channel_code": "5SPORT",
+          "channel_number": "אפיק 55",
+          "is_free_tier": true,
+          "tier_name": "ערוץ פתוח בסיסי (בחינם בכל החבילות)",
+          "tier_badge": "🟢 ערוץ פתוח לכולם (אפיק 55)",
+          "tier_type": "FREE",
           "is_live": true,
-          "broadcast_title": "NFL - ליגת הפוטבול האמריקאית: ניו אינגלנד פטריוטס - מינסוטה וייקינגס, מחזור 14",
-          "broadcast_time": "03:15",
+          "broadcast_title": "NBA: מיאמי - ניו יורק ניקס, עונה סדירה",
+          "broadcast_time": "03:30",
           "status": "CONFIRMED_BROADCAST",
           "badge": "שידור חי בערוץ הספורט"
         },
@@ -30296,7 +30365,7 @@
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1585.0,
+          "hours_ago": 1601.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -30434,7 +30503,7 @@
         "ben_saraf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1564.0,
+          "hours_ago": 1580.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -30458,7 +30527,7 @@
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1564.0,
+          "hours_ago": 1580.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -30579,7 +30648,7 @@
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1537.0,
+          "hours_ago": 1553.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -30604,7 +30673,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1537.0,
+        "hours_ago": 1553.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -30741,7 +30810,7 @@
         "ben_saraf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1515.5,
+          "hours_ago": 1531.8,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -30765,7 +30834,7 @@
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1515.5,
+          "hours_ago": 1531.8,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -30886,7 +30955,7 @@
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1512.3,
+          "hours_ago": 1528.6,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -31007,7 +31076,7 @@
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1466.5,
+          "hours_ago": 1482.8,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -31128,7 +31197,7 @@
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1423.0,
+          "hours_ago": 1439.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -31153,7 +31222,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1423.0,
+        "hours_ago": 1439.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -31290,7 +31359,7 @@
         "ben_saraf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1420.0,
+          "hours_ago": 1436.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -31314,7 +31383,7 @@
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1420.0,
+          "hours_ago": 1436.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -31452,7 +31521,7 @@
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1393.0,
+          "hours_ago": 1409.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -31476,7 +31545,7 @@
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1393.0,
+          "hours_ago": 1409.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -31501,7 +31570,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1393.0,
+        "hours_ago": 1409.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -31638,7 +31707,7 @@
         "ben_saraf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1371.5,
+          "hours_ago": 1387.8,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -31652,7 +31721,7 @@
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1371.5,
+          "hours_ago": 1387.8,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -31773,7 +31842,7 @@
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1323.0,
+          "hours_ago": 1339.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -31894,7 +31963,7 @@
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1321.0,
+          "hours_ago": 1337.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -31919,7 +31988,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1321.0,
+        "hours_ago": 1337.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -32056,7 +32125,7 @@
         "ben_saraf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1203.5,
+          "hours_ago": 1219.8,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -32070,7 +32139,7 @@
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1203.5,
+          "hours_ago": 1219.8,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -32181,7 +32250,7 @@
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1201.0,
+          "hours_ago": 1217.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -32206,7 +32275,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1201.0,
+        "hours_ago": 1217.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -32326,7 +32395,7 @@
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1200.5,
+          "hours_ago": 1216.8,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -32464,7 +32533,7 @@
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1153.0,
+          "hours_ago": 1169.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -32488,7 +32557,7 @@
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1153.0,
+          "hours_ago": 1169.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -32513,7 +32582,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1153.0,
+        "hours_ago": 1169.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -32650,7 +32719,7 @@
         "ben_saraf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1131.5,
+          "hours_ago": 1147.8,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -32664,7 +32733,7 @@
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1131.5,
+          "hours_ago": 1147.8,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -32792,7 +32861,7 @@
         "ben_saraf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1109.0,
+          "hours_ago": 1125.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -32816,7 +32885,7 @@
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1109.0,
+          "hours_ago": 1125.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -32937,7 +33006,7 @@
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1106.0,
+          "hours_ago": 1122.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -33079,7 +33148,7 @@
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1059.5,
+          "hours_ago": 1075.8,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -33190,7 +33259,7 @@
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1059.0,
+          "hours_ago": 1075.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -33311,7 +33380,7 @@
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1056.0,
+          "hours_ago": 1072.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -33336,7 +33405,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1056.0,
+        "hours_ago": 1072.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -33456,7 +33525,7 @@
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1011.0,
+          "hours_ago": 1027.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -33577,7 +33646,7 @@
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1009.0,
+          "hours_ago": 1025.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -33602,7 +33671,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1009.0,
+        "hours_ago": 1025.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -33743,7 +33812,7 @@
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 987.5,
+          "hours_ago": 1003.8,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -33864,7 +33933,7 @@
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 968.0,
+          "hours_ago": 984.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -33889,7 +33958,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 968.0,
+        "hours_ago": 984.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -34009,7 +34078,7 @@
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 963.0,
+          "hours_ago": 979.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -34151,7 +34220,7 @@
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 941.0,
+          "hours_ago": 957.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -34283,7 +34352,7 @@
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 914.5,
+          "hours_ago": 930.8,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -34394,7 +34463,7 @@
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 914.0,
+          "hours_ago": 930.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -34515,7 +34584,7 @@
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 913.0,
+          "hours_ago": 929.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -34540,7 +34609,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 913.0,
+        "hours_ago": 929.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -34681,7 +34750,7 @@
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 866.5,
+          "hours_ago": 882.8,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -34802,7 +34871,7 @@
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 865.0,
+          "hours_ago": 881.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -34827,7 +34896,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 865.0,
+        "hours_ago": 881.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -34947,7 +35016,7 @@
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 864.0,
+          "hours_ago": 880.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -35068,7 +35137,7 @@
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 816.0,
+          "hours_ago": 832.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -35093,7 +35162,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 816.0,
+        "hours_ago": 832.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -35213,7 +35282,7 @@
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 816.0,
+          "hours_ago": 832.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -35355,7 +35424,7 @@
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 794.5,
+          "hours_ago": 810.8,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -35476,7 +35545,7 @@
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 792.0,
+          "hours_ago": 808.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -35501,7 +35570,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 792.0,
+        "hours_ago": 808.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -35642,7 +35711,7 @@
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 770.5,
+          "hours_ago": 786.8,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -35763,7 +35832,7 @@
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 769.0,
+          "hours_ago": 785.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -35884,7 +35953,7 @@
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 720.0,
+          "hours_ago": 736.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -36005,7 +36074,7 @@
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 719.0,
+          "hours_ago": 735.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -36030,7 +36099,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 719.0,
+        "hours_ago": 735.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -36171,7 +36240,7 @@
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 698.0,
+          "hours_ago": 714.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -36292,7 +36361,7 @@
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 696.0,
+          "hours_ago": 712.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -36317,7 +36386,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 696.0,
+        "hours_ago": 712.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -36454,7 +36523,7 @@
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 648.0,
+          "hours_ago": 664.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -36478,7 +36547,7 @@
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 648.0,
+          "hours_ago": 664.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -36503,7 +36572,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 648.0,
+        "hours_ago": 664.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -36644,7 +36713,7 @@
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 626.0,
+          "hours_ago": 642.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -36765,7 +36834,7 @@
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 601.0,
+          "hours_ago": 617.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -36907,7 +36976,7 @@
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 578.5,
+          "hours_ago": 594.8,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -37028,7 +37097,7 @@
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 578.0,
+          "hours_ago": 594.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -37053,7 +37122,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 578.0,
+        "hours_ago": 594.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -37173,7 +37242,7 @@
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 554.0,
+          "hours_ago": 570.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -37188,7 +37257,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 554.0,
+        "hours_ago": 570.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": false,
@@ -37319,7 +37388,7 @@
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 530.5,
+          "hours_ago": 546.8,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -37440,7 +37509,7 @@
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 528.0,
+          "hours_ago": 544.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -37561,7 +37630,7 @@
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 506.0,
+          "hours_ago": 522.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -37576,7 +37645,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 506.0,
+        "hours_ago": 522.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": false,
@@ -37703,7 +37772,7 @@
         "ben_saraf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 482.5,
+          "hours_ago": 498.8,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -37717,7 +37786,7 @@
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 482.5,
+          "hours_ago": 498.8,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -37838,7 +37907,7 @@
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 480.0,
+          "hours_ago": 496.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -37959,7 +38028,7 @@
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 458.5,
+          "hours_ago": 474.8,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -37984,7 +38053,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 458.5,
+        "hours_ago": 474.8,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -38104,7 +38173,7 @@
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 456.0,
+          "hours_ago": 472.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -38225,7 +38294,7 @@
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 411.0,
+          "hours_ago": 427.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -38250,7 +38319,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 411.0,
+        "hours_ago": 427.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -38391,7 +38460,7 @@
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 410.5,
+          "hours_ago": 426.8,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -38512,7 +38581,7 @@
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 408.0,
+          "hours_ago": 424.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -38654,7 +38723,7 @@
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 362.0,
+          "hours_ago": 378.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -38775,7 +38844,7 @@
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 360.0,
+          "hours_ago": 376.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -38800,7 +38869,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 360.0,
+        "hours_ago": 376.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -38920,7 +38989,7 @@
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 360.0,
+          "hours_ago": 376.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -39058,7 +39127,7 @@
         "ben_saraf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 314.5,
+          "hours_ago": 330.8,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -39082,7 +39151,7 @@
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 314.5,
+          "hours_ago": 330.8,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -39203,7 +39272,7 @@
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 312.5,
+          "hours_ago": 328.8,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -39228,7 +39297,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 312.5,
+        "hours_ago": 328.8,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -39365,7 +39434,7 @@
         "ben_saraf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 292.0,
+          "hours_ago": 308.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -39379,7 +39448,7 @@
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 292.0,
+          "hours_ago": 308.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -39500,7 +39569,7 @@
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 268.0,
+          "hours_ago": 284.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -39525,7 +39594,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 268.0,
+        "hours_ago": 284.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -39645,7 +39714,7 @@
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 265.0,
+          "hours_ago": 281.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -39783,7 +39852,7 @@
         "ben_saraf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 242.5,
+          "hours_ago": 258.8,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -39797,7 +39866,7 @@
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 242.5,
+          "hours_ago": 258.8,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -39918,7 +39987,7 @@
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 240.0,
+          "hours_ago": 256.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -40039,7 +40108,7 @@
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 215.0,
+          "hours_ago": 231.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -40064,7 +40133,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 215.0,
+        "hours_ago": 231.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -40205,7 +40274,7 @@
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 194.0,
+          "hours_ago": 210.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -40326,7 +40395,7 @@
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 193.0,
+          "hours_ago": 209.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -40447,7 +40516,7 @@
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 168.0,
+          "hours_ago": 184.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -40472,7 +40541,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 168.0,
+        "hours_ago": 184.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -40592,7 +40661,7 @@
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 120.0,
+          "hours_ago": 136.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -40617,7 +40686,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 120.0,
+        "hours_ago": 136.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -40737,7 +40806,7 @@
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 97.0,
+          "hours_ago": 113.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -40879,7 +40948,7 @@
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 74.0,
+          "hours_ago": 90.3,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -40931,9 +41000,9 @@
         "abbrev": "NO",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png"
       },
-      "status": "In Progress",
-      "status_detail": "5.1 - 4th Quarter",
-      "is_completed": false,
+      "status": "Final",
+      "status_detail": "Final/OT",
+      "is_completed": true,
       "season_type": "עונה סדירה (Regular Season)",
       "season_type_en": "Regular Season",
       "season_type_id": 2,
@@ -40947,7 +41016,7 @@
         "tier_badge": "🟢 ערוץ פתוח לכולם (אפיק 55)",
         "tier_type": "FREE",
         "is_live": true,
-        "broadcast_title": "NBA: דאלאס - פורטלנד",
+        "broadcast_title": "גביע NBA: בוסטון סלטיקס - סן אנטוניו ספרס",
         "broadcast_time": "03:00",
         "status": "CONFIRMED_BROADCAST",
         "badge": "שידור חי בערוץ הספורט"
@@ -41016,11 +41085,31 @@
       "player_boxscores": {
         "ben_saraf": {
           "available": false,
-          "is_completed": false
+          "is_completed": true
         },
         "danny_wolf": {
-          "available": false,
-          "is_completed": false
+          "available": true,
+          "is_completed": true,
+          "hours_ago": 18.8,
+          "is_spoiler_period": true,
+          "stats": {
+            "has_played": true,
+            "minutes": "33",
+            "points": "21",
+            "rebounds": "12",
+            "assists": "5",
+            "steals": "1",
+            "blocks": "1",
+            "fg": "6-11",
+            "three_pt": "6-10",
+            "ft": "3-4",
+            "turnovers": "1",
+            "plus_minus": "+15",
+            "final_scores": {
+              "BKN": "121",
+              "NO": "116"
+            }
+          }
         }
       }
     },
@@ -41053,9 +41142,9 @@
         "abbrev": "POR",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png"
       },
-      "status": "In Progress",
-      "status_detail": "3:22 - 3rd Quarter",
-      "is_completed": false,
+      "status": "Final",
+      "status_detail": "Final",
+      "is_completed": true,
       "season_type": "עונה סדירה (Regular Season)",
       "season_type_en": "Regular Season",
       "season_type_id": 2,
@@ -41069,7 +41158,7 @@
         "tier_badge": "🟢 ערוץ פתוח לכולם (אפיק 55)",
         "tier_type": "FREE",
         "is_live": true,
-        "broadcast_title": "NBA: דאלאס - פורטלנד",
+        "broadcast_title": "גביע NBA: בוסטון סלטיקס - סן אנטוניו ספרס",
         "broadcast_time": "03:00",
         "status": "CONFIRMED_BROADCAST",
         "badge": "שידור חי בערוץ הספורט"
@@ -41120,13 +41209,53 @@
       },
       "player_boxscores": {
         "deni_avdija": {
-          "available": false,
-          "is_completed": false
+          "available": true,
+          "is_completed": true,
+          "hours_ago": 18.3,
+          "is_spoiler_period": true,
+          "stats": {
+            "has_played": true,
+            "minutes": "33",
+            "points": "27",
+            "rebounds": "9",
+            "assists": "4",
+            "steals": "2",
+            "blocks": "0",
+            "fg": "9-20",
+            "three_pt": "3-10",
+            "ft": "6-8",
+            "turnovers": "11",
+            "plus_minus": "-9",
+            "final_scores": {
+              "DAL": "129",
+              "POR": "95"
+            }
+          }
         }
       },
       "player_boxscore": {
-        "available": false,
-        "is_completed": false
+        "available": true,
+        "is_completed": true,
+        "hours_ago": 18.3,
+        "is_spoiler_period": true,
+        "stats": {
+          "has_played": true,
+          "minutes": "33",
+          "points": "27",
+          "rebounds": "9",
+          "assists": "4",
+          "steals": "2",
+          "blocks": "0",
+          "fg": "9-20",
+          "three_pt": "3-10",
+          "ft": "6-8",
+          "turnovers": "11",
+          "plus_minus": "-9",
+          "final_scores": {
+            "DAL": "129",
+            "POR": "95"
+          }
+        }
       }
     },
     {
@@ -41158,24 +41287,24 @@
         "abbrev": "MIN",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png"
       },
-      "status": "Scheduled",
-      "status_detail": "Thu, December 10th at 10:00 PM EST",
-      "is_completed": false,
+      "status": "Final",
+      "status_detail": "Final",
+      "is_completed": true,
       "season_type": "עונה סדירה (Regular Season)",
       "season_type_en": "Regular Season",
       "season_type_id": 2,
       "us_broadcast": "DAZN MIN",
       "tv_broadcast": {
-        "channel_name": "5LIVE (ערוץ 5 לייב)",
-        "channel_code": "5LIVE",
-        "channel_number": "אפיק 58",
+        "channel_name": "5MAX (ערוץ 5 מקס)",
+        "channel_code": "5MAX",
+        "channel_number": "אפיק 60",
         "is_free_tier": false,
-        "tier_name": "ערוץ בתשלום נוסף (חבילת פרימיום)",
-        "tier_badge": "🔒 ערוץ בתשלום (אפיק 58)",
+        "tier_name": "ערוץ בתשלום נוסף",
+        "tier_badge": "🔒 ערוץ בתשלום (אפיק 60)",
         "tier_type": "PAID",
         "is_live": true,
-        "broadcast_title": "NFL - ליגת הפוטבול האמריקאית: ניו אינגלנד פטריוטס - מינסוטה וייקינגס, מחזור 14",
-        "broadcast_time": "03:15",
+        "broadcast_title": "NHL ליגת ההוקי האמריקאית: סן חוזה שארקס - לוס אנג׳לס קינגס",
+        "broadcast_time": "05:00",
         "status": "CONFIRMED_BROADCAST",
         "badge": "שידור חי בערוץ הספורט"
       },
@@ -41225,8 +41354,28 @@
       },
       "player_boxscores": {
         "emanuel_sharp": {
-          "available": false,
-          "is_completed": false
+          "available": true,
+          "is_completed": true,
+          "hours_ago": 16.3,
+          "is_spoiler_period": true,
+          "stats": {
+            "has_played": true,
+            "minutes": "11",
+            "points": "9",
+            "rebounds": "1",
+            "assists": "0",
+            "steals": "1",
+            "blocks": "0",
+            "fg": "2-4",
+            "three_pt": "1-2",
+            "ft": "4-4",
+            "turnovers": "0",
+            "plus_minus": "+10",
+            "final_scores": {
+              "SAC": "109",
+              "MIN": "106"
+            }
+          }
         }
       }
     },
@@ -60083,7 +60232,7 @@
     "is_playing": "YES",
     "detail": "Healthy / No injuries reported",
     "source": "ESPN / NBA Official Roster",
-    "last_updated": "2026-12-11T03:00:17.165495+00:00"
+    "last_updated": "2026-12-11T19:18:42.872086+00:00"
   },
   "total_games": 86,
   "games": [
@@ -60165,7 +60314,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1537.0,
+        "hours_ago": 1553.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -60265,7 +60414,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1423.0,
+        "hours_ago": 1439.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -60365,7 +60514,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1393.0,
+        "hours_ago": 1409.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -60465,7 +60614,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1321.0,
+        "hours_ago": 1337.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -60565,7 +60714,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1201.0,
+        "hours_ago": 1217.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -60665,7 +60814,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1153.0,
+        "hours_ago": 1169.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -60765,7 +60914,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1056.0,
+        "hours_ago": 1072.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -60865,7 +61014,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1009.0,
+        "hours_ago": 1025.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -60965,7 +61114,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 968.0,
+        "hours_ago": 984.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -61065,7 +61214,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 913.0,
+        "hours_ago": 929.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -61165,7 +61314,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 865.0,
+        "hours_ago": 881.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -61265,7 +61414,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 816.0,
+        "hours_ago": 832.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -61365,7 +61514,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 792.0,
+        "hours_ago": 808.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -61465,7 +61614,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 719.0,
+        "hours_ago": 735.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -61565,7 +61714,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 696.0,
+        "hours_ago": 712.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -61665,7 +61814,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 648.0,
+        "hours_ago": 664.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -61765,7 +61914,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 578.0,
+        "hours_ago": 594.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -61865,7 +62014,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 554.0,
+        "hours_ago": 570.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": false,
@@ -61955,7 +62104,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 506.0,
+        "hours_ago": 522.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": false,
@@ -62045,7 +62194,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 458.5,
+        "hours_ago": 474.8,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -62145,7 +62294,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 411.0,
+        "hours_ago": 427.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -62245,7 +62394,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 360.0,
+        "hours_ago": 376.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -62345,7 +62494,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 312.5,
+        "hours_ago": 328.8,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -62445,7 +62594,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 268.0,
+        "hours_ago": 284.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -62545,7 +62694,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 215.0,
+        "hours_ago": 231.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -62645,7 +62794,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 168.0,
+        "hours_ago": 184.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -62745,7 +62894,7 @@
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 120.0,
+        "hours_ago": 136.3,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -62796,9 +62945,9 @@
         "abbrev": "POR",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png"
       },
-      "status": "In Progress",
-      "status_detail": "3:22 - 3rd Quarter",
-      "is_completed": false,
+      "status": "Final",
+      "status_detail": "Final",
+      "is_completed": true,
       "season_type": "עונה סדירה (Regular Season)",
       "season_type_en": "Regular Season",
       "season_type_id": 2,
@@ -62812,7 +62961,7 @@
         "tier_badge": "🟢 ערוץ פתוח לכולם (אפיק 55)",
         "tier_type": "FREE",
         "is_live": true,
-        "broadcast_title": "NBA: דאלאס - פורטלנד",
+        "broadcast_title": "גביע NBA: בוסטון סלטיקס - סן אנטוניו ספרס",
         "broadcast_time": "03:00",
         "status": "CONFIRMED_BROADCAST",
         "badge": "שידור חי בערוץ הספורט"
@@ -62843,8 +62992,28 @@
         "channel_url": "https://www.youtube.com/@PiniBarel"
       },
       "player_boxscore": {
-        "available": false,
-        "is_completed": false
+        "available": true,
+        "is_completed": true,
+        "hours_ago": 18.3,
+        "is_spoiler_period": true,
+        "stats": {
+          "has_played": true,
+          "minutes": "33",
+          "points": "27",
+          "rebounds": "9",
+          "assists": "4",
+          "steals": "2",
+          "blocks": "0",
+          "fg": "9-20",
+          "three_pt": "3-10",
+          "ft": "6-8",
+          "turnovers": "11",
+          "plus_minus": "-9",
+          "final_scores": {
+            "DAL": "129",
+            "POR": "95"
+          }
+        }
       }
     },
     {
