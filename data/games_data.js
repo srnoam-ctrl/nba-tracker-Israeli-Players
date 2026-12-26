@@ -1,12 +1,21 @@
 window.GAMES_DATA = {
-  "last_updated": "2026-12-26T11:21:35.883923+02:00",
-  "last_updated_display": "26/12/2026 11:21:35",
+  "last_updated": "2026-12-26T17:59:06.715633+02:00",
+  "last_updated_display": "26/12/2026 17:59:06",
   "pini_channel": {
     "channel_name": "ספורט באיכות גבוהה (פיני בראל)",
     "series_name": "מעקבדיה",
     "channel_url": "https://www.youtube.com/@PiniBarel",
-    "total_recent_videos": 59,
+    "total_recent_videos": 60,
     "recent_videos": [
+      {
+        "title": "לייב #מעקבדיה | דני אבדיה נגד וושינגטון במפגש נקמה מול האקסית (רכש חדש לפורטלנד)",
+        "link": "https://www.youtube.com/watch?v=cR4zbyeKTSo",
+        "video_id": "cR4zbyeKTSo",
+        "thumbnail": "https://img.youtube.com/vi/cR4zbyeKTSo/mqdefault.jpg",
+        "published_date": "2026-12-26",
+        "published_full": "2026-12-26T14:14:31+00:00",
+        "is_nba": true
+      },
       {
         "title": "הטרייד של דנבר והקליפרס | הפירוק של מילווקי | פורטלנד צוברת נצחונות #241",
         "link": "https://www.youtube.com/watch?v=GvR7wpYuzlk",
@@ -562,7 +571,7 @@ window.GAMES_DATA = {
         "is_playing": "YES",
         "detail": "Healthy / No injuries reported",
         "source": "ESPN / NBA Official Roster",
-        "last_updated": "2026-12-26T09:21:41.048529+00:00"
+        "last_updated": "2026-12-26T15:59:17.487986+00:00"
       },
       "total_games": 86,
       "games": [
@@ -644,7 +653,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1903.4,
+            "hours_ago": 1910.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -744,7 +753,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1789.4,
+            "hours_ago": 1796.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -844,7 +853,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1759.4,
+            "hours_ago": 1766.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -944,7 +953,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1687.4,
+            "hours_ago": 1694.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -1044,7 +1053,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1567.4,
+            "hours_ago": 1574.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -1144,7 +1153,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1519.4,
+            "hours_ago": 1526.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -1244,7 +1253,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1422.4,
+            "hours_ago": 1429.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -1344,7 +1353,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1375.4,
+            "hours_ago": 1382.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -1444,7 +1453,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1334.4,
+            "hours_ago": 1341.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -1544,7 +1553,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1279.4,
+            "hours_ago": 1286.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -1644,7 +1653,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1231.4,
+            "hours_ago": 1238.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -1744,7 +1753,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1182.4,
+            "hours_ago": 1189.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -1844,7 +1853,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1158.4,
+            "hours_ago": 1165.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -1944,7 +1953,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1085.4,
+            "hours_ago": 1092.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -2044,7 +2053,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1062.4,
+            "hours_ago": 1069.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -2144,7 +2153,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1014.4,
+            "hours_ago": 1021.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -2244,7 +2253,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 944.4,
+            "hours_ago": 951.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -2344,7 +2353,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 920.4,
+            "hours_ago": 927.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -2434,7 +2443,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 872.4,
+            "hours_ago": 879.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -2524,7 +2533,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 824.9,
+            "hours_ago": 831.5,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -2624,7 +2633,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 777.4,
+            "hours_ago": 784.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -2724,7 +2733,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 726.4,
+            "hours_ago": 733.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -2824,7 +2833,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 678.9,
+            "hours_ago": 685.5,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -2924,7 +2933,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 634.4,
+            "hours_ago": 641.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -3024,7 +3033,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 581.4,
+            "hours_ago": 588.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -3124,7 +3133,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 534.4,
+            "hours_ago": 541.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -3224,7 +3233,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 486.4,
+            "hours_ago": 493.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -3324,7 +3333,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 368.4,
+            "hours_ago": 375.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -3424,7 +3433,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 318.4,
+            "hours_ago": 325.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -3524,7 +3533,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 245.4,
+            "hours_ago": 252.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -3624,7 +3633,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 201.4,
+            "hours_ago": 208.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -3724,7 +3733,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 154.4,
+            "hours_ago": 161.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -3824,7 +3833,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 104.9,
+            "hours_ago": 111.5,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -3924,7 +3933,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 56.9,
+            "hours_ago": 63.5,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -8209,7 +8218,7 @@ window.GAMES_DATA = {
         "is_playing": "YES",
         "detail": "Healthy / No injuries reported",
         "source": "ESPN / NBA Official Roster",
-        "last_updated": "2026-12-26T09:21:41.137773+00:00"
+        "last_updated": "2026-12-26T15:59:17.597070+00:00"
       },
       "total_games": 86,
       "games": [
@@ -8291,7 +8300,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1930.4,
+            "hours_ago": 1937.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -8391,7 +8400,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1881.9,
+            "hours_ago": 1888.5,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -8491,7 +8500,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1786.4,
+            "hours_ago": 1793.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -8591,7 +8600,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1737.9,
+            "hours_ago": 1744.5,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -8681,7 +8690,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1569.9,
+            "hours_ago": 1576.5,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -8771,7 +8780,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1497.9,
+            "hours_ago": 1504.5,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -8861,7 +8870,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1475.4,
+            "hours_ago": 1482.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -9841,7 +9850,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 848.9,
+            "hours_ago": 855.5,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -10091,7 +10100,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 680.9,
+            "hours_ago": 687.5,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -10191,7 +10200,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 658.4,
+            "hours_ago": 665.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -10281,7 +10290,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 608.9,
+            "hours_ago": 615.5,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -15356,7 +15365,7 @@ window.GAMES_DATA = {
         "is_playing": "YES",
         "detail": "Healthy / No injuries reported",
         "source": "ESPN / NBA Official Roster",
-        "last_updated": "2026-12-26T09:21:41.211308+00:00"
+        "last_updated": "2026-12-26T15:59:17.632021+00:00"
       },
       "total_games": 86,
       "games": [
@@ -15438,7 +15447,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1930.4,
+            "hours_ago": 1937.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -15538,7 +15547,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1881.9,
+            "hours_ago": 1888.5,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -15638,7 +15647,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1786.4,
+            "hours_ago": 1793.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -15738,7 +15747,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1737.9,
+            "hours_ago": 1744.5,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -15838,7 +15847,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1569.9,
+            "hours_ago": 1576.5,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -15928,7 +15937,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1497.9,
+            "hours_ago": 1504.5,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -16018,7 +16027,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1475.4,
+            "hours_ago": 1482.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -16118,7 +16127,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1425.9,
+            "hours_ago": 1432.5,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -16208,7 +16217,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1353.9,
+            "hours_ago": 1360.5,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -16308,7 +16317,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1307.4,
+            "hours_ago": 1314.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -16398,7 +16407,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1280.9,
+            "hours_ago": 1287.5,
             "is_spoiler_period": false,
             "stats": {
               "has_played": false,
@@ -16488,7 +16497,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1232.9,
+            "hours_ago": 1239.5,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -16588,7 +16597,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1160.9,
+            "hours_ago": 1167.5,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -16688,7 +16697,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1136.9,
+            "hours_ago": 1143.5,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -16788,7 +16797,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1064.4,
+            "hours_ago": 1071.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -16888,7 +16897,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 992.4,
+            "hours_ago": 999.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -16988,7 +16997,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 944.9,
+            "hours_ago": 951.5,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -17088,7 +17097,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 896.9,
+            "hours_ago": 903.5,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -17188,7 +17197,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 848.9,
+            "hours_ago": 855.5,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -17288,7 +17297,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 776.9,
+            "hours_ago": 783.5,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -17388,7 +17397,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 728.4,
+            "hours_ago": 735.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -17488,7 +17497,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 680.9,
+            "hours_ago": 687.5,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -17588,7 +17597,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 658.4,
+            "hours_ago": 665.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -17688,7 +17697,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 608.9,
+            "hours_ago": 615.5,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -17788,7 +17797,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 560.4,
+            "hours_ago": 567.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -17888,7 +17897,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 440.4,
+            "hours_ago": 447.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -17988,7 +17997,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 368.9,
+            "hours_ago": 375.5,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -18088,7 +18097,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 301.4,
+            "hours_ago": 308.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -18188,7 +18197,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 273.4,
+            "hours_ago": 280.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -18288,7 +18297,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 224.9,
+            "hours_ago": 231.5,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -18388,7 +18397,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 176.9,
+            "hours_ago": 183.5,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -18488,7 +18497,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 133.4,
+            "hours_ago": 140.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -18588,7 +18597,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 104.9,
+            "hours_ago": 111.5,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -18688,7 +18697,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 56.9,
+            "hours_ago": 63.5,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -22973,7 +22982,7 @@ window.GAMES_DATA = {
         "is_playing": "YES",
         "detail": "Healthy / No injuries reported",
         "source": "ESPN / NBA Official Roster",
-        "last_updated": "2026-12-26T09:21:41.273327+00:00"
+        "last_updated": "2026-12-26T15:59:17.732269+00:00"
       },
       "total_games": 87,
       "games": [
@@ -23055,7 +23064,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1951.4,
+            "hours_ago": 1958.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -23155,7 +23164,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1878.6,
+            "hours_ago": 1885.2,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -23255,7 +23264,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1832.9,
+            "hours_ago": 1839.5,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -23355,7 +23364,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1759.4,
+            "hours_ago": 1766.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -23455,7 +23464,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1689.4,
+            "hours_ago": 1696.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -23555,7 +23564,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1566.9,
+            "hours_ago": 1573.5,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -23655,7 +23664,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1519.4,
+            "hours_ago": 1526.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -23755,7 +23764,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1472.4,
+            "hours_ago": 1479.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -23855,7 +23864,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1425.4,
+            "hours_ago": 1432.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -23955,7 +23964,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1377.4,
+            "hours_ago": 1384.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -24055,7 +24064,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1329.4,
+            "hours_ago": 1336.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -24155,7 +24164,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1280.4,
+            "hours_ago": 1287.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -24255,7 +24264,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1230.4,
+            "hours_ago": 1237.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -24355,7 +24364,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1182.4,
+            "hours_ago": 1189.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -24455,7 +24464,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1135.4,
+            "hours_ago": 1142.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -24555,7 +24564,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1086.4,
+            "hours_ago": 1093.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -24655,7 +24664,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 1014.4,
+            "hours_ago": 1021.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -24755,7 +24764,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 967.4,
+            "hours_ago": 974.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -24855,7 +24864,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 894.4,
+            "hours_ago": 901.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -24955,7 +24964,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 846.4,
+            "hours_ago": 853.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -25055,7 +25064,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 822.4,
+            "hours_ago": 829.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -25155,7 +25164,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 774.4,
+            "hours_ago": 781.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -25255,7 +25264,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 726.4,
+            "hours_ago": 733.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -25355,7 +25364,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 631.4,
+            "hours_ago": 638.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -25455,7 +25464,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 606.4,
+            "hours_ago": 613.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -25555,7 +25564,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 559.4,
+            "hours_ago": 566.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -25655,7 +25664,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 463.4,
+            "hours_ago": 470.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -25755,7 +25764,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 366.4,
+            "hours_ago": 373.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -25855,7 +25864,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 295.4,
+            "hours_ago": 302.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -25955,7 +25964,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 224.4,
+            "hours_ago": 231.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -26055,7 +26064,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 176.4,
+            "hours_ago": 183.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -26155,7 +26164,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 130.4,
+            "hours_ago": 137.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -26255,7 +26264,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 105.4,
+            "hours_ago": 112.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -26355,7 +26364,7 @@ window.GAMES_DATA = {
           "player_boxscore": {
             "available": true,
             "is_completed": true,
-            "hours_ago": 54.4,
+            "hours_ago": 61.0,
             "is_spoiler_period": false,
             "stats": {
               "has_played": true,
@@ -30799,7 +30808,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1951.4,
+          "hours_ago": 1958.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -30937,7 +30946,7 @@ window.GAMES_DATA = {
         "ben_saraf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1930.4,
+          "hours_ago": 1937.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -30961,7 +30970,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1930.4,
+          "hours_ago": 1937.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -31082,7 +31091,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1903.4,
+          "hours_ago": 1910.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -31107,7 +31116,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1903.4,
+        "hours_ago": 1910.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -31244,7 +31253,7 @@ window.GAMES_DATA = {
         "ben_saraf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1881.9,
+          "hours_ago": 1888.5,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -31268,7 +31277,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1881.9,
+          "hours_ago": 1888.5,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -31389,7 +31398,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1878.6,
+          "hours_ago": 1885.2,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -31510,7 +31519,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1832.9,
+          "hours_ago": 1839.5,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -31631,7 +31640,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1789.4,
+          "hours_ago": 1796.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -31656,7 +31665,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1789.4,
+        "hours_ago": 1796.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -31793,7 +31802,7 @@ window.GAMES_DATA = {
         "ben_saraf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1786.4,
+          "hours_ago": 1793.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -31817,7 +31826,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1786.4,
+          "hours_ago": 1793.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -31955,7 +31964,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1759.4,
+          "hours_ago": 1766.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -31979,7 +31988,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1759.4,
+          "hours_ago": 1766.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -32004,7 +32013,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1759.4,
+        "hours_ago": 1766.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -32141,7 +32150,7 @@ window.GAMES_DATA = {
         "ben_saraf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1737.9,
+          "hours_ago": 1744.5,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -32155,7 +32164,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1737.9,
+          "hours_ago": 1744.5,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -32276,7 +32285,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1689.4,
+          "hours_ago": 1696.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -32397,7 +32406,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1687.4,
+          "hours_ago": 1694.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -32422,7 +32431,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1687.4,
+        "hours_ago": 1694.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -32559,7 +32568,7 @@ window.GAMES_DATA = {
         "ben_saraf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1569.9,
+          "hours_ago": 1576.5,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -32573,7 +32582,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1569.9,
+          "hours_ago": 1576.5,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -32684,7 +32693,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1567.4,
+          "hours_ago": 1574.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -32709,7 +32718,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1567.4,
+        "hours_ago": 1574.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -32829,7 +32838,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1566.9,
+          "hours_ago": 1573.5,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -32967,7 +32976,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1519.4,
+          "hours_ago": 1526.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -32991,7 +33000,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1519.4,
+          "hours_ago": 1526.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -33016,7 +33025,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1519.4,
+        "hours_ago": 1526.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -33153,7 +33162,7 @@ window.GAMES_DATA = {
         "ben_saraf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1497.9,
+          "hours_ago": 1504.5,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -33167,7 +33176,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1497.9,
+          "hours_ago": 1504.5,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -33295,7 +33304,7 @@ window.GAMES_DATA = {
         "ben_saraf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1475.4,
+          "hours_ago": 1482.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -33319,7 +33328,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1475.4,
+          "hours_ago": 1482.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -33440,7 +33449,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1472.4,
+          "hours_ago": 1479.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -33582,7 +33591,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1425.9,
+          "hours_ago": 1432.5,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -33693,7 +33702,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1425.4,
+          "hours_ago": 1432.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -33814,7 +33823,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1422.4,
+          "hours_ago": 1429.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -33839,7 +33848,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1422.4,
+        "hours_ago": 1429.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -33959,7 +33968,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1377.4,
+          "hours_ago": 1384.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -34080,7 +34089,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1375.4,
+          "hours_ago": 1382.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -34105,7 +34114,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1375.4,
+        "hours_ago": 1382.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -34246,7 +34255,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1353.9,
+          "hours_ago": 1360.5,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -34367,7 +34376,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1334.4,
+          "hours_ago": 1341.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -34392,7 +34401,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1334.4,
+        "hours_ago": 1341.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -34512,7 +34521,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1329.4,
+          "hours_ago": 1336.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -34654,7 +34663,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1307.4,
+          "hours_ago": 1314.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -34786,7 +34795,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1280.9,
+          "hours_ago": 1287.5,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -34897,7 +34906,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1280.4,
+          "hours_ago": 1287.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -35018,7 +35027,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1279.4,
+          "hours_ago": 1286.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -35043,7 +35052,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1279.4,
+        "hours_ago": 1286.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -35184,7 +35193,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1232.9,
+          "hours_ago": 1239.5,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -35305,7 +35314,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1231.4,
+          "hours_ago": 1238.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -35330,7 +35339,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1231.4,
+        "hours_ago": 1238.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -35450,7 +35459,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1230.4,
+          "hours_ago": 1237.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -35571,7 +35580,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1182.4,
+          "hours_ago": 1189.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -35596,7 +35605,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1182.4,
+        "hours_ago": 1189.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -35716,7 +35725,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1182.4,
+          "hours_ago": 1189.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -35858,7 +35867,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1160.9,
+          "hours_ago": 1167.5,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -35979,7 +35988,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1158.4,
+          "hours_ago": 1165.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -36004,7 +36013,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1158.4,
+        "hours_ago": 1165.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -36145,7 +36154,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1136.9,
+          "hours_ago": 1143.5,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -36266,7 +36275,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1135.4,
+          "hours_ago": 1142.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -36387,7 +36396,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1086.4,
+          "hours_ago": 1093.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -36508,7 +36517,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1085.4,
+          "hours_ago": 1092.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -36533,7 +36542,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1085.4,
+        "hours_ago": 1092.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -36674,7 +36683,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1064.4,
+          "hours_ago": 1071.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -36795,7 +36804,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1062.4,
+          "hours_ago": 1069.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -36820,7 +36829,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1062.4,
+        "hours_ago": 1069.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -36957,7 +36966,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1014.4,
+          "hours_ago": 1021.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -36981,7 +36990,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 1014.4,
+          "hours_ago": 1021.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -37006,7 +37015,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1014.4,
+        "hours_ago": 1021.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -37147,7 +37156,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 992.4,
+          "hours_ago": 999.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -37268,7 +37277,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 967.4,
+          "hours_ago": 974.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -37410,7 +37419,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 944.9,
+          "hours_ago": 951.5,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -37531,7 +37540,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 944.4,
+          "hours_ago": 951.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -37556,7 +37565,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 944.4,
+        "hours_ago": 951.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -37676,7 +37685,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 920.4,
+          "hours_ago": 927.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -37691,7 +37700,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 920.4,
+        "hours_ago": 927.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": false,
@@ -37822,7 +37831,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 896.9,
+          "hours_ago": 903.5,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -37943,7 +37952,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 894.4,
+          "hours_ago": 901.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -38064,7 +38073,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 872.4,
+          "hours_ago": 879.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -38079,7 +38088,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 872.4,
+        "hours_ago": 879.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": false,
@@ -38206,7 +38215,7 @@ window.GAMES_DATA = {
         "ben_saraf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 848.9,
+          "hours_ago": 855.5,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -38220,7 +38229,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 848.9,
+          "hours_ago": 855.5,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -38341,7 +38350,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 846.4,
+          "hours_ago": 853.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -38462,7 +38471,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 824.9,
+          "hours_ago": 831.5,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -38487,7 +38496,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 824.9,
+        "hours_ago": 831.5,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -38607,7 +38616,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 822.4,
+          "hours_ago": 829.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -38728,7 +38737,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 777.4,
+          "hours_ago": 784.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -38753,7 +38762,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 777.4,
+        "hours_ago": 784.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -38894,7 +38903,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 776.9,
+          "hours_ago": 783.5,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -39015,7 +39024,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 774.4,
+          "hours_ago": 781.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -39157,7 +39166,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 728.4,
+          "hours_ago": 735.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -39278,7 +39287,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 726.4,
+          "hours_ago": 733.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -39303,7 +39312,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 726.4,
+        "hours_ago": 733.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -39423,7 +39432,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 726.4,
+          "hours_ago": 733.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -39561,7 +39570,7 @@ window.GAMES_DATA = {
         "ben_saraf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 680.9,
+          "hours_ago": 687.5,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -39585,7 +39594,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 680.9,
+          "hours_ago": 687.5,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -39706,7 +39715,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 678.9,
+          "hours_ago": 685.5,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -39731,7 +39740,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 678.9,
+        "hours_ago": 685.5,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -39868,7 +39877,7 @@ window.GAMES_DATA = {
         "ben_saraf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 658.4,
+          "hours_ago": 665.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -39882,7 +39891,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 658.4,
+          "hours_ago": 665.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -40003,7 +40012,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 634.4,
+          "hours_ago": 641.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -40028,7 +40037,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 634.4,
+        "hours_ago": 641.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -40148,7 +40157,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 631.4,
+          "hours_ago": 638.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -40286,7 +40295,7 @@ window.GAMES_DATA = {
         "ben_saraf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 608.9,
+          "hours_ago": 615.5,
           "is_spoiler_period": false,
           "stats": {
             "has_played": false,
@@ -40300,7 +40309,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 608.9,
+          "hours_ago": 615.5,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -40421,7 +40430,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 606.4,
+          "hours_ago": 613.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -40542,7 +40551,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 581.4,
+          "hours_ago": 588.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -40567,7 +40576,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 581.4,
+        "hours_ago": 588.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -40708,7 +40717,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 560.4,
+          "hours_ago": 567.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -40829,7 +40838,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 559.4,
+          "hours_ago": 566.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -40950,7 +40959,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 534.4,
+          "hours_ago": 541.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -40975,7 +40984,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 534.4,
+        "hours_ago": 541.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -41095,7 +41104,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 486.4,
+          "hours_ago": 493.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -41120,7 +41129,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 486.4,
+        "hours_ago": 493.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -41240,7 +41249,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 463.4,
+          "hours_ago": 470.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -41382,7 +41391,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 440.4,
+          "hours_ago": 447.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -41524,7 +41533,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 368.9,
+          "hours_ago": 375.5,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -41645,7 +41654,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 368.4,
+          "hours_ago": 375.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -41670,7 +41679,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 368.4,
+        "hours_ago": 375.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -41790,7 +41799,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 366.4,
+          "hours_ago": 373.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -41911,7 +41920,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 318.4,
+          "hours_ago": 325.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -41936,7 +41945,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 318.4,
+        "hours_ago": 325.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -42077,7 +42086,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 301.4,
+          "hours_ago": 308.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -42198,7 +42207,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 295.4,
+          "hours_ago": 302.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -42340,7 +42349,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 273.4,
+          "hours_ago": 280.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -42461,7 +42470,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 245.4,
+          "hours_ago": 252.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -42486,7 +42495,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 245.4,
+        "hours_ago": 252.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -42627,7 +42636,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 224.9,
+          "hours_ago": 231.5,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -42748,7 +42757,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 224.4,
+          "hours_ago": 231.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -42869,7 +42878,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 201.4,
+          "hours_ago": 208.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -42894,7 +42903,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 201.4,
+        "hours_ago": 208.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -43035,7 +43044,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 176.9,
+          "hours_ago": 183.5,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -43156,7 +43165,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 176.4,
+          "hours_ago": 183.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -43277,7 +43286,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 154.4,
+          "hours_ago": 161.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -43302,7 +43311,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 154.4,
+        "hours_ago": 161.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -43443,7 +43452,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 133.4,
+          "hours_ago": 140.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -43564,7 +43573,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 130.4,
+          "hours_ago": 137.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -43685,7 +43694,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 105.4,
+          "hours_ago": 112.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -43840,7 +43849,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 104.9,
+          "hours_ago": 111.5,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -43868,7 +43877,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 104.9,
+          "hours_ago": 111.5,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -43893,7 +43902,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 104.9,
+        "hours_ago": 111.5,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -44013,7 +44022,7 @@ window.GAMES_DATA = {
         "deni_avdija": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 56.9,
+          "hours_ago": 63.5,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -44038,7 +44047,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 56.9,
+        "hours_ago": 63.5,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -44179,7 +44188,7 @@ window.GAMES_DATA = {
         "danny_wolf": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 56.9,
+          "hours_ago": 63.5,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -44300,7 +44309,7 @@ window.GAMES_DATA = {
         "emanuel_sharp": {
           "available": true,
           "is_completed": true,
-          "hours_ago": 54.4,
+          "hours_ago": 61.0,
           "is_spoiler_period": false,
           "stats": {
             "has_played": true,
@@ -61166,7 +61175,7 @@ window.GAMES_DATA = {
     "is_playing": "YES",
     "detail": "Healthy / No injuries reported",
     "source": "ESPN / NBA Official Roster",
-    "last_updated": "2026-12-26T09:21:41.048529+00:00"
+    "last_updated": "2026-12-26T15:59:17.487986+00:00"
   },
   "total_games": 86,
   "games": [
@@ -61248,7 +61257,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1903.4,
+        "hours_ago": 1910.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -61348,7 +61357,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1789.4,
+        "hours_ago": 1796.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -61448,7 +61457,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1759.4,
+        "hours_ago": 1766.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -61548,7 +61557,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1687.4,
+        "hours_ago": 1694.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -61648,7 +61657,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1567.4,
+        "hours_ago": 1574.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -61748,7 +61757,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1519.4,
+        "hours_ago": 1526.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -61848,7 +61857,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1422.4,
+        "hours_ago": 1429.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -61948,7 +61957,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1375.4,
+        "hours_ago": 1382.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -62048,7 +62057,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1334.4,
+        "hours_ago": 1341.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -62148,7 +62157,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1279.4,
+        "hours_ago": 1286.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -62248,7 +62257,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1231.4,
+        "hours_ago": 1238.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -62348,7 +62357,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1182.4,
+        "hours_ago": 1189.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -62448,7 +62457,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1158.4,
+        "hours_ago": 1165.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -62548,7 +62557,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1085.4,
+        "hours_ago": 1092.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -62648,7 +62657,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1062.4,
+        "hours_ago": 1069.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -62748,7 +62757,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 1014.4,
+        "hours_ago": 1021.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -62848,7 +62857,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 944.4,
+        "hours_ago": 951.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -62948,7 +62957,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 920.4,
+        "hours_ago": 927.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": false,
@@ -63038,7 +63047,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 872.4,
+        "hours_ago": 879.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": false,
@@ -63128,7 +63137,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 824.9,
+        "hours_ago": 831.5,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -63228,7 +63237,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 777.4,
+        "hours_ago": 784.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -63328,7 +63337,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 726.4,
+        "hours_ago": 733.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -63428,7 +63437,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 678.9,
+        "hours_ago": 685.5,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -63528,7 +63537,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 634.4,
+        "hours_ago": 641.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -63628,7 +63637,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 581.4,
+        "hours_ago": 588.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -63728,7 +63737,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 534.4,
+        "hours_ago": 541.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -63828,7 +63837,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 486.4,
+        "hours_ago": 493.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -63928,7 +63937,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 368.4,
+        "hours_ago": 375.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -64028,7 +64037,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 318.4,
+        "hours_ago": 325.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -64128,7 +64137,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 245.4,
+        "hours_ago": 252.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -64228,7 +64237,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 201.4,
+        "hours_ago": 208.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -64328,7 +64337,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 154.4,
+        "hours_ago": 161.0,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -64428,7 +64437,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 104.9,
+        "hours_ago": 111.5,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
@@ -64528,7 +64537,7 @@ window.GAMES_DATA = {
       "player_boxscore": {
         "available": true,
         "is_completed": true,
-        "hours_ago": 56.9,
+        "hours_ago": 63.5,
         "is_spoiler_period": false,
         "stats": {
           "has_played": true,
